@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "GA Premium",
+  "version": "12.4",
+  "description": "GA Premium — AI-powered tools for Lovable.",
+  "permissions": ["storage", "activeTab", "scripting", "tabs", "cookies", "alarms"],
+  "host_permissions": [
+    "https://*.lovable.dev/*",
+    "https://lovable.dev/*",
+    "https://api.lovable.dev/*",
+    "https://lovable-api.com/*",
+    "https://project--c9a00b99-1396-43b0-96c9-e606af64b4b5.lovable.app/*",
+    "https://lovable.powerkits.net/*",
+    "https://gapremiumlovable-extension.vercel.app/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {},
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.lovable.dev/*", "https://lovable.dev/*"],
+      "js": ["drag-blocker.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://*.lovable.dev/*", "https://lovable.dev/*", "https://api.lovable.dev/*"],
+      "js": ["pageHook.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://*.lovable.dev/*", "https://lovable.dev/*", "https://api.lovable.dev/*"],
+      "js": ["hwFingerprint.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "payload.js",
+        "hwFingerprint.js",
+        "jszip.min.js",
+        "powerkits-core.js",
+        "powerkits-core.css",
+        "icons/*.png"
+      ],
+      "matches": ["https://*.lovable.dev/*", "https://lovable.dev/*", "https://api.lovable.dev/*"]
+    }
+  ]
+}

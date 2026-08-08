@@ -1,0 +1,3584 @@
+[0] ql-send
+[1] verifying security
+[2] [data-message-role="user"],[data-role="user"],[data-author="user"],[data-testid*="user-message"],[data-testid*="message-user"],[data-testid="user-message"],[class*="user-message"],[class*="message-user"]
+[3] image/
+[4] <div class="ql-modo-plano-body">
+[5] Grande
+[6] prepareContent
+[7] file error
+[8] calc(100vw - 20px)
+[9] Bearer 
+[10] lastIndexOf
+[11] timeout
+[12] <label class="qlLm-label">LICENSE KEY</label>
+[13] magic
+[14] https://pszychsrfssqozxpwbdr.supabase.co/rest/v1/user_roles?select=role
+[15] Content-Type
+[16] </section>
+[17] ql-chat-clear
+[18] https://api.lovable.dev/files/generate-download-url
+[19] inflateEnd
+[20] Encrypted zip are not supported
+[21] flags
+[22] get
+[23] </span></div></div>
+[24] JSZip can't accept a stream when loading a zip file.
+[25] display:flex;flex-direction:column;overflow:hidden;font-family:system-ui,-apple-system,sans-serif;color:#f4f4f5;
+[26]  | 
+[27] <button class="qlL-icon 
+[28] querySelector
+[29] insert
+[30] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+[31] ql_license_key
+[32] now
+[33] d_desc
+[34] sendPromptNativeViaBackground
+[35] __qlNativeReapplyT
+[36] ql-minimize
+[37] need dictionary
+[38] categoryId
+[39] platform
+[40] ql_blocked_message
+[41] <span class="ql-status-badge ql-badge-pro">PRO</span>
+[42] ./common
+[43] </button>
+[44] streamInfo
+[45] wrap
+[46] resume
+[47] incorrect data check
+[48] align-items
+[49] diskNumber
+[50] list
+[51] ql_show_activation
+[52] lovasiriSpeechEvent
+[53] copy
+[54] getDay
+[55] openedSource
+[56] .qlNp-list
+[57] online_count
+[58] removeChild
+[59] disconnect
+[60] height
+[61] [data-role="statTexts"]
+[62] ql-notif-list
+[63] <span class="qlL-cfg-method-num">02</span>
+[64] <button id="ql-minimize" class="ql-icon-btn">
+[65] externalFileAttributes
+[66] <div class="qlMc2-optIcon">ð</div>
+[67] " data-pkg-price="
+[68] &lt;
+[69] substr
+[70] [data-role="name"]
+[71] currentFile
+[72] #ql-onb-expand
+[73] ql_prompt_templates
+[74] pretty
+[75] qlNativeBound
+[76] getFullYear
+[77] Z_FINISH
+[78] zIndex
+[79] <div class="ql-action-center">
+[80] License not found
+[81] Token not found. Wait for sync
+[82] license_revoked
+[83] distbits
+[84] static_len
+[85] isPaused
+[86] DOMContentLoaded
+[87] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+[88] lovableTokenFound
+[89] headphones
+[90] document
+[91] linear-gradient(90deg,#ef4444,#dc2626)
+[92] </span>
+[93] 669792vLoCmU
+[94] End of data reached (data length = 
+[95] Download Full Project
+[96] token
+[97] Disable Shield
+[98] ql-upd-sidecard
+[99] ql-native-toast
+[100] <div class="ql-enter-collapser">
+[101] __lovasiri_native_intercept
+[102] sort
+[103] <div class="qlL-cfg-head">
+[104] hist
+[105] inflateInit2
+[106] nice_length
+[107] This extension has been blocked.
+[108] Outros
+[109] <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px;margin-bottom:12px">
+[110] string2buf
+[111] qlLovasiriSkipInsertFallback
+[112] next_out
+[113] data
+[114] data-lovasiri-frozen-text
+[115] _bindStream
+[116] <div class="qlTplDash-stat"><span>Active</span><b data-role="statActive">0</b></div>
+[117] pointerType
+[118] created_at
+[119] left
+[120] user_name
+[121] <br class="ProseMirror-trailingBreak">
+[122] ql_user_name
+[123] <p class="qlLm-sub">Activate your license to unlock all premium tools in the extension.</p>
+[124] statTexts
+[125] ./lib/zlib/constants
+[126] meta
+[127] setProperty
+[128] startsWith
+[129] mode
+[130] No output type specified.
+[131] checkOffset
+[132] <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+[133] ql-shortcuts-toggle
+[134] <div class="ql-field">
+[135] <button class="qlMc2-opt" id="qlMc2-connect" type="button">
+[136] __lovasiri_iframe_skip__
+[137] lovable_workspace_skills_user
+[138] activateSidebar
+[139] data-method
+[140] <h2 class="qlLm-title">Welcome to Lovable PowerKits</h2>
+[141] <div class="qlTplDash-stat"><span>Texts</span><b data-role="statTexts">0</b></div>
+[142] [data-role="catName"]
+[143] position
+[144] log
+[145] redesign
+[146] onEnd
+[147] remoteSpeechEvent
+[148] <p class="qlNp-empty">No notifications.</p>
+[149] [LovaSiri][DEV] core-bundle dev-nexus.1 carregado
+[150] Corrupted zip : compression 
+[151] matched
+[152] extend
+[153] ql_dark_mode
+[154] linear-gradient(90deg,#ef4444,#b91c1c)
+[155] ql-open
+[156] extra_base
+[157] scale(0.95)
+[158] input[type="file"], label, button, [role="button"], [aria-label], [title]
+[159] background
+[160] inherits
+[161] <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:8px 10px;margin-bottom:6px;font-size:12px;line-height:1.4;color:#e4e4e7">
+[162] <div class="ql-notif-header">
+[163]  unknown (inner file : 
+[164] ql_show_history_btn
+[165] __lovasiriInjectedInstances
+[166] ./utf8
+[167] Cannot resolve promise with itself
+[168] extra_len
+[169] ql_blocked_reason
+[170] data-skill
+[171] ping
+[172] <span class="qlNp-title">
+[173] exports
+[174] _upstreamEnded
+[175] â° Expirada
+[176] callFulfilled
+[177] nextNode
+[178] getBoundingClientRect
+[179] ql_expires_at
+[180] delay
+[181] No files found
+[182] overflow
+[183] ql-header
+[184] busy
+[185] kind
+[186] .qlMc2-opt::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(239,68,68,.0),rgba(239,68,68,.55),rgba(239,68,68,.0));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.25s}
+[187] <div class="qlL-cfg-tpl-active-name">
+[188] lov_
+[189] data-testid
+[190] substring
+[191] ./load
+[192] ql-log-success
+[193] <span>Extension version</span><b>v
+[194] shift
+[195] max_lazy
+[196] catName
+[197] map
+[198] ql-minimized
+[199] qlL-hist-popup
+[200] aria-expanded
+[201] data:
+[202] <p style="font-size:10px;color:var(--ql-muted);margin-bottom:4px">Your license key</p>
+[203] ql-publish-close
+[204] MessageChannel
+[205] types
+[206] internalFileAttributes
+[207] readAsDataURL
+[208] deflateInfo
+[209] ql-sync-status
+[210] ql-log-error
+[211] upload_url
+[212] Install the new version of the extension to unlock the features.
+[213] findExtraFieldUnicodePath
+[214] __qlNativeChatHardInterceptorsInstalled
+[215] box
+[216] Number must have 9 digits.
+[217] flattenChunks
+[218] %;background:
+[219] emit
+[220] mergeStreamInfo
+[221] Utf8EncodeWorker
+[222] ql-light
+[223] icon
+[224] flex-direction:column
+[225] visible
+[226] clientHeight
+[227] <div class="qlLm-logo" id="qlLm-logo">
+[228] <span class="ql-shortcuts-title">QUICK SHORTCUTS</span>
+[229] error_display
+[230] _pakoOptions
+[231] warn
+[232] ../base64
+[233] stat_desc
+[234] anexo
+[235] match_available
+[236] insertBefore
+[237] &limit=1
+[238] Otimizar
+[239] ./crc32
+[240] <button data-ql-rm="
+[241] <div class="ql-pay-methods">
+[242] data-pkg-name
+[243] version
+[244] <div class="ql-lock-icon" id="ql-brand-logo-wrap"><span class="ql-lock-default">ð</span></div>
+[245] ql_show_sidepanel_btn
+[246] <div id="ql-tab-content">
+[247] generateWorker
+[248] [data-testid*="message" i], [class*="message" i]
+[249] PK
+[250] _outputType
+[251] w_mask
+[252] application/zip
+[253] security scan
+[254] <div id="ql-custom-alert" class="ql-custom-alert" style="display:none">
+[255] _internalType
+[256] touch-action
+[257] <div class="qlMc2-card" role="dialog" aria-modal="true">
+[258]  is not supported by this method
+[259] â  Project not synced.
+[260] </span><span>
+[261] image/jpeg
+[262] nodebuffer
+[263] METHOD 2 Â· SECURITY SCAN (send-lovable-prompt5)
+[264] ./zlib/messages
+[265] Multi-volumes zip are not supported
+[266] <div class="ql-modo-plano-step"><span class="ql-modo-plano-step-num">4</span><span class="ql-modo-plano-step-text"><strong>Turn off Plan Mode</strong> and send it through the extension; that way no extra credits are used.</span></div>
+[267] <span id="qlH-count" style="font-size:11px;color:#a1a1aa"></span>
+[268] win32
+[269] qlL-on
+[270] <span class="ql-sync-text">â³ Waiting for sync...</span>
+[271] Z_NEED_DICT
+[272] _sources
+[273] bitFlag
+[274] <div id="ql-aa-wrap" style="display:none">
+[275] <button type="button" data-action="saveCategory">Save category</button>
+[276] createdAt
+[277] Bugs
+[278] <span class="qlMc2-optTag">Trocar Supabase</span>
+[279] onRejected
+[280] utf8decode
+[281] " style="width:
+[282] chunks
+[283] Prompt vazio da edge function
+[284] <div id="ql-update-banner" style="display:none"></div>
+[285] https://api.lovable.dev/files/generate-upload-url
+[286] removeEventListener
+[287] relativeOffsetEndOfZip64CentralDir
+[288] user-select:none
+[289] <span class="qlL-cfg-method-info">
+[290] <div id="ql-footer" class="ql-footer">
+[291] max
+[292] Promise
+[293] heap
+[294] start
+[295] <span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:rgba(255,255,255,0.06);border-radius:4px;">ð</span>
+[296] qlL-license-modal
+[297] application/vnd.openxmlformats-officedocument.wordprocessingml.document
+[298] firstChild
+[299] dragover
+[300] cancelForm
+[301] editor
+[302] invalid_license
+[303] License Settings
+[304] destType
+[305] inline_
+[306] <span class="ql-pkg-popular">â­ POPULAR</span>
+[307] 7QUDPPe
+[308] form
+[309] the loaded zip file
+[310] contentBuffer
+[311] dataset
+[312] Anexado ð
+[313] Files
+[314] ins_h
+[315] .qlMc2-opt h3{margin:0 0 6px;font-size:15px;font-weight:800}
+[316] ./external
+[317] className
+[318] act
+[319] zip64EndOfCentralSize
+[320] ql_launcher_expanded
+[321] __qlLovasiriBuild
+[322] split
+[323] ql-native-send-active
+[324] extra_bits
+[325] */*
+[326] /skill:
+[327] <div class="ql-action-right-send">
+[328] utf8encode
+[329] span
+[330] <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+[331] <button id="ql-checkout-back" class="ql-icon-btn" title="Voltar">â</button>
+[332] nlen
+[333] stream error
+[334] <div class="ql-pkg-card
+[335] <div class="ql-pay-section">
+[336]  is not supported by this platform
+[337] <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01"/><path d="M12 10h.01"/><path d="M16 10h.01"/>
+[338] <button class="ql-skill-item" data-skill="
+[339] offsetWidth
+[340] [PowerKits][DEV][intercept] sendPromptNativeViaBackground unavailable â real prompt will not be sent
+[341]  ql-bar-urgent
+[342] status
+[343] compressWorker
+[344] <div class="qlTplDash-list" data-role="list"></div>
+[345] 84a09806934dea5ab61e0bf1ae7c03bea3c19b25d17d8af4
+[346] contains
+[347] application/octet-stream
+[348] cors
+[349] <div id="ql-pay-log" class="ql-pay-log"></div>
+[350] Saturday
+[351] ð° Pagar 
+[352] [contenteditable="true"]
+[353] security verification
+[354] qlFlashFrozenBubbleLabel
+[355] compression
+[356] [data-role="list"]
+[357] zip
+[358] suspended
+[359] ql-native-attach-bar
+[360] inflate
+[361] <strong>Plan/Think mode</strong> can consume credits, but it helps a lot. Use it in moderation!
+[362] pointer-events:none
+[363] Improve the user interface making it more modern, responsive and accessible, following UX/UI best practices.
+[364] shield
+[365]  excede 20MB.
+[366] METHOD 1 Â· FIX BUILD ERROR (send-lovable-prompt6)
+[367] readInt
+[368] addEventListener
+[369] method
+[370] <span class="ql-toggle-label-inline">Plan</span>
+[371] <div class="qlL-cfg-avatar-ring"></div>
+[372] borderRadius
+[373] <div class="ql-pay-title">Pagamento Confirmado!</div>
+[374] <div class="qlL-cfg-user">
+[375] ;base64,
+[376] fileNameStr
+[377] source
+[378] pipe
+[379] <div style="font-size:48px;margin-bottom:12px">ð</div>
+[380] dmax
+[381] Buf16
+[382] submit
+[383] uploading
+[384] memLevel
+[385] service-not-allowed
+[386] Use Default Chat
+[387] #ql-onb-dismiss
+[388] invalid stored block lengths
+[389] defaults
+[390] windowBits
+[391] Warning
+[392] has_stree
+[393] user_id
+[394] <button id="ql-shield-btn" class="ql-shield-btn">
+[395] mpesa
+[396] <div class="qlTplDash-preview">
+[397] output
+[398] .qlMc2-body{padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+[399] some
+[400] join
+[401] <span class="ql-method-icon">ð³</span> e-Mola
+[402] block
+[403] Your license has expired. Activate again to continue.
+[404] Comments
+[405] checkSignature
+[406] hcrc
+[407] edit
+[408] all
+[409] [LovaSiri] css inject failed
+[410] name
+[411] callRejected
+[412] onclick
+[413] clone
+[414] canvas
+[415] deflateInit2
+[416] .ql-chat-messages
+[417] duplicate
+[418] ql-onboarding-tooltip
+[419] .zip
+[420] Corrupted zip or bug: expected 
+[421] proxyFetch
+[422] total
+[423] connect
+[424] <div class="qlLm-backdrop" style="position:absolute;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(8px)"></div>
+[425] prompt
+[426] lastError
+[427] observe
+[428] build_revoked
+[429] 18nMpNgZ
+[430] checked
+[431] disksCount
+[432] _tickAndRepeat
+[433] deflateEnd
+[434] hasAttribute
+[435] <span>MANAGE TEXTS</span>
+[436] button, [role="button"]
+[437] link
+[438] LSI-2026-9F3A-K7M2-X1P8-Q5N4-T6V7-W8B9
+[439] final
+[440] encode
+[441] <button id="ql-migrate-cloud" class="ql-watermark-btn ql-migrate-cloud-btn" style="background:linear-gradient(135deg,rgba(239,68,68,0.18),rgba(127,29,29,0.10));border-color:rgba(239,68,68,0.45);color:#fca5a5;margin-top:6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M17.5 19H7a5 5 0 0 1-.8-9.9A6 6 0 0 1 17.8 7.2A4.5 4.5 0 0 1 17.5 19Z"/><path d="M12 12v6"/><path d="m9 15 3 3 3-3"/></svg> Migrate Cloud</button>
+[442] <ul class="ql-pkg-features">
+[443] createTreeWalker
+[444] isStream
+[445] https://pszychsrfssqozxpwbdr.supabase.co/functions/v1/migrate-import-prompt
+[446] reject
+[447] <div class="qlTplDash-formFoot"><button type="submit" class="qlTplDash-save">Save</button></div>
+[448] Lovable project not synced. Open the project in Lovable and try again.
+[449] HISTORY (24h)
+[450] <li>Clique em <b>Load unpacked</b> and select the new folder.</li>
+[451] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+[452] ./utils/common
+[453] add
+[454] qlL-cfg-v124-style
+[455] tpl
+[456] readExtraFields
+[457] application/msword
+[458] localHeaderOffset
+[459] round
+[460] ql-msg
+[461] opt_len
+[462] random
+[463] classList
+[464] readyState
+[465] expired
+[466] .ql-tab
+[467] removeListener
+[468] ql-drag-overlay
+[469] onStart
+[470] Wait for the file upload to finish.
+[471] readAndCheckSignature
+[472] <span class="qlL-cfg-method-check">
+[473] Your license was disconnected. Activate again to continue.
+[474] none
+[475] ql_send_method
+[476] ql-enter-send
+[477] Arquivo grande
+[478] <span class="ql-countdown-expired">â° License expired</span><div class="ql-trial-bar"><div class="ql-trial-bar-fill ql-bar-expired" style="width:0%"></div></div>
+[479] apply
+[480] ../nodejs/NodejsStreamOutputAdapter
+[481] zero
+[482] closest
+[483] Corrupted zip: can't find the ZIP64 end of central directory
+[484] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+[485] <div class="ql-modo-plano-modal">
+[486] <p style="font-size:10px;color:var(--ql-muted);margin-bottom:12px">Paste the key above to activate the extension.</p>
+[487] MutationObserver
+[488]  <span id="ql-shield-label">Enable Shield</span>
+[489] session_id
+[490] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+[491] [data-lovasiri-frozen-text]
+[492] <!-- Custom Alert -->
+[493] lovable_workspaceIds
+[494] lookahead
+[495] </details>
+[496] propName
+[497] must be an array
+[498] lovasiri
+[499] .qlL-strip
+[500] stopImmediatePropagation
+[501] alignSelf
+[502] STORE
+[503] appendChild
+[504] gzip
+[505] ð« Remove Watermark
+[506] lovasiri-floating-css
+[507] elems
+[508] <button type="button" data-action="edit">Edit</button>
+[509] leftOver
+[510] Buf32
+[511] workspaceIds
+[512] ql-launcher
+[513] data-pkg-id
+[514] concat
+[515] deflateRaw
+[516] withStreamInfo
+[517] <div class="ql-sweetalert-box">
+[518] wordprocessing
+[519] catch
+[520] <span>Notifications</span>
+[521] data-lovasiri-original-text
+[522] __qlLovLastDropAt
+[523] "><span class="ql-skill-ico">
+[524] isLocked
+[525] .ql-skill-chip-x
+[526] padding:14px
+[527] __qlReturnBtnGuard
+[528] ql-packages-list
+[529] </span></div><div class="ql-trial-bar"><div class="ql-trial-bar-fill
+[530] target
+[531] msg
+[532] ql_session_id
+[533] <div id="ql-trial-countdown" class="ql-trial-countdown" style="display:none"></div>
+[534] MAX_VALUE_16BITS
+[535] hold
+[536] storage
+[537] active
+[538] " data-key="
+[539] <div id="ql-resize-handle" class="ql-resize-handle"></div>
+[540] <div class="qlL-cfg-foot">
+[541] position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:2147483647;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);font-family:Inter,sans-serif
+[542] qlTplDash-back
+[543] removeAttribute
+[544] header
+[545] preview
+[546]  enviando...)
+[547] getElementById
+[548] <div class="qlNp-item-title">
+[549] postMessage
+[550] [QL] Package load error:
+[551] blob
+[552] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+[553] ../support
+[554] gap:6px
+[555] right
+[556] qlFreezeBubble
+[557] [PowerKits] Selected method:
+[558] index
+[559] append
+[560] <button class="ql-icon-btn" title="Tema">
+[561] GET
+[562] chunkSize
+[563] visibilitychange
+[564] createElement
+[565] __qlAutoApproveInstalled
+[566] <div class="qlL-cfg-sub">Which method do you want to use?</div>
+[567] resize
+[568] cleanUp
+[569] total_in
+[570] <button id="ql-remove-watermark" class="ql-watermark-btn">ð« Remove Watermark</button>
+[571] margin
+[572] promise
+[573] fixed
+[574] ql_license_valid
+[575] xflags
+[576] revokeObjectURL
+[577] heap_len
+[578] </ol>
+[579] <button class="ql-upd-side-btn" disabled>File unavailable</button>
+[580] pointerup
+[581] max_code
+[582] bin
+[583] device_replaced
+[584] omit
+[585] <div class="qlNp-item">
+[586] </div></div>
+[587] Native Lovable editor not found.
+[588] 633790mYNmbv
+[589] accept
+[590] JSZip
+[591] Criando projeto...
+[592] ql-sweetalert-visible
+[593] <div id="ql-notif-list" class="ql-notif-list">
+[594] " title="
+[595] prev
+[596] ql-aa-on
+[597] application/yaml
+[598] You need at least 1 credit in your Lovable account.
+[599] Failed to create directly in Lovable
+[600] <div style="display:flex;justify-content:space-between;margin-top:6px;font-size:10px">
+[601] nextSibling
+[602] arrayBuffer
+[603] is-checked
+[604] rotate(180deg)
+[605] <div style="display:flex;gap:8px">
+[606] <button class="ql-skill-btn" title="Adicionar Skill">
+[607] min
+[608] 3.10.1
+[609] back
+[610] top
+[611] parseZIP64ExtraField
+[612] CENTRAL_DIRECTORY_END
+[613] qlL-expanded
+[614] 0 auto 34px
+[615] file
+[616] lendyn
+[617] onreadystatechange
+[618] whave
+[619] insertReplacementText
+[620] <div class="ql-aa-confirm-glow"></div>
+[621] <svg id="ql-enter-collapse-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+[622] visualViewport
+[623] Analyze ONLY the frontend code (components, hooks, UI) and fix visual and interface logic bugs. Do NOT change the database, RLS policies, authentication, triggers, edge functions or Supabase tables.
+[624] onChanged
+[625]  MB
+[626] readData
+[627] <div class="ql-pay-field">
+[628] ð Copy key
+[629] STORE decompression
+[630] remove
+[631] _data
+[632] addCategory
+[633] https://pszychsrfssqozxpwbdr.supabase.co/functions/v1/
+[634] bound
+[635] 2147483647
+[636] <button type="button" class="qlTplDash-action" data-action="addCategory">â Adicionar Categoria</button>
+[637] The Lovable input is unlocked again.
+[638] __qlLovasiriIntentActiveUntil
+[639] qlL-flip-down
+[640] main,[role="main"],[data-testid*="chat"],[class*="chat"],[class*="conversation"],[class*="thread"]
+[641] [AutoApprove] Enabled (ultra light, only on the Navigating to notice)
+[642] description
+[643] wsize
+[644] <span>PowerKits</span>
+[645] then
+[646] 2147483646
+[647] createFolders
+[648] hash_bits
+[649] div
+[650] search
+[651] dataIsReady
+[652] innerText
+[653] " type="button">
+[654] <button id="ql-minimize" class="ql-minimize-btn">
+[655] /functions/v1/upload-prompt-image
+[656] ql-aa-pill-mini
+[657]  arquivos.
+[658] ' has already been used.
+[659] [data-role="active"]
+[660] ql_sidebar_mode
+[661] button[aria-label*="attach" i], button[aria-label*="anex" i], button[title*="attach" i], button[title*="anex" i]
+[662] lock
+[663] form[data-testid*="chat"], [data-testid*="chat-input"], [data-testid*="prompt"]
+[664] innerWidth
+[665] [LovaSiri] anexo nativo pronto:
+[666] <h2 class="ql-sweetalert-title">License Expired!</h2>
+[667] clipboard
+[668] uint8array
+[669] <b>METHOD 1</b>
+[670] ql-sidepanel-btn
+[671] fill
+[672] fileCommentLength
+[673] __qlLovasiriNexusInstalled
+[674] loadOptions
+[675] wbits
+[676] ql_integrity_ts
+[677] qlL-notif-alert
+[678] PENDING
+[679] expires_at
+[680] ./lib/inflate
+[681] â³ Enviando: 
+[682] Auto-Aprovar DESATIVADO
+[683] <p class="ql-sweetalert-text">Your license period has ended. Renew now to continue.</p>
+[684] fromCharCode
+[685] Reorganize the code into reusable, well-structured components with single responsibilities.
+[686] last
+[687] <h3>Connect the Project</h3>
+[688] " data-idx="
+[689] --qlL-panel-width
+[690] <p style="color:#d4d4d8;font-size:14px;line-height:1.5;margin:0 0 8px">This extension is being resold without authorization. For that reason it has been blocked and will no longer receive updates, fixes or official support.</p>
+[691] <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6"/><path d="M11 8v6"/></svg>
+[692] %"></div></div>
+[693] ð Preparando...
+[694] <span class="ql-status-badge ql-badge-test">TEST</span>
+[695] ql_launcher_pos
+[696] license_expired
+[697] logo_url
+[698] pan-y
+[699] Z_OK
+[700] size
+[701] changelog
+[702] qlL-toast
+[703] zip64
+[704] <button id="ql-aa-toggle" class="ql-watermark-btn" style="margin-top:6px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg> <span id="ql-aa-toggle-label">Auto-Approve</span> <span class="ql-aa-pill-mini" id="ql-aa-pill-mini">OFF</span></button>
+[705] contents
+[706] ">â</button>
+[707] ql-migrate-cloud-style
+[708] resolver must be a function
+[709] sendMessage
+[710] focus
+[711] byteLength
+[712] <div class="ql-selected-pkg">ð¦ <strong>
+[713] ql-pay-log ql-pay-error
+[714] loadAsync
+[715] resolve
+[716] [class*="attachment" i], [class*="file" i], [class*="chip" i], [data-testid*="attachment" i], [data-testid*="file" i], li, [role="listitem"]
+[717] string
+[718] opt
+[719] CENTRAL_FILE_HEADER
+[720] shiftKey
+[721] endsWith
+[722] pathname
+[723] byteAt
+[724] deflateReset
+[725] w_bits
+[726] getTypeOf
+[727] 653685eAwdpi
+[728] array
+[729] [LovaSiri][DEV] Nexus-mode fetch intercept instalado
+[730] email
+[731] revoked
+[732] â Connection error
+[733] work
+[734] sane
+[735]  Suporte</a>
+[736] subarray
+[737] pop
+[738] 783368CybLJF
+[739] catList
+[740] ql-migrate-cloud-modal
+[741] ql-native-toast-visible
+[742] <button id="ql-native-chat-btn" class="ql-native-chat-btn">
+[743] timestamp
+[744] <div><h2>Auto Texts</h2><p>Panel to create, filter and enable one default text at a time.</p></div>
+[745] flush
+[746] /* ============================================
+   Lovable PowerKits â Floating Popup â Cyberpunk Neo-UI
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+#ql-floating, #ql-floating * {
+  box-sizing: border-box;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+#ql-floating {
+  --ql-bg: #0c0c0e;
+  --ql-bg-2: #050506;
+  --ql-surface: rgba(255,255,255,0.03);
+  --ql-surface-2: rgba(255,255,255,0.05);
+  --ql-border: rgba(255,255,255,0.06);
+  --ql-border-2: rgba(255,255,255,0.10);
+  --ql-text: #e2e2e4;
+  --ql-text-muted: rgba(255,255,255,0.45);
+  --ql-text-dim: rgba(255,255,255,0.25);
+  --ql-accent: #ef4444;
+  --ql-accent-2: #dc2626;
+  --ql-success: #10b981;
+  --ql-warn: #f59e0b;
+  --ql-radius: 14px;
+
+  position: fixed;
+  z-index: 2147483647;
+  width: 380px;
+  max-height: 86vh;
+  background: var(--ql-bg);
+  color: var(--ql-text);
+  border: 1px solid var(--ql-border-2);
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 0 0 1px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+  animation: ql-pop 0.22s cubic-bezier(0.18,0.89,0.32,1.28);
+}
+@keyframes ql-pop { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: scale(1); } }
+
+#ql-floating.ql-minimized {
+  width: auto !important; height: auto !important;
+  min-width: 280px; min-height: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: default;
+}
+#ql-floating.ql-minimized > *:not(#ql-header) { display: none !important; }
+#ql-floating.ql-minimized #ql-header {
+  border-bottom: 0; padding: 8px 12px; background: rgba(255,255,255,0.02);
+  display: flex; align-items: center; justify-content: space-between;
+  cursor: grab; border-radius: 12px;
+}
+#ql-floating.ql-minimized .ql-header-left,
+#ql-floating.ql-minimized .ql-header-right { display: flex; }
+
+/* ===== HEADER ===== */
+#ql-header {
+  position: relative;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 11px 14px;
+  background: rgba(255,255,255,0.02);
+  border-bottom: 1px solid var(--ql-border);
+  cursor: grab;
+  user-select: none;
+}
+#ql-header:active { cursor: grabbing; }
+.ql-header-left, .ql-header-right { display: flex; align-items: center; gap: 6px; }
+.ql-brand { font-size: 12px; font-weight: 800; letter-spacing: 0.04em; color: var(--ql-text); }
+.ql-title { font-size: 12px; font-weight: 800; }
+.ql-dot { width: 8px; height: 8px; border-radius: 99px; background: var(--ql-accent); box-shadow: 0 0 8px var(--ql-accent); }
+.ql-badge {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 800;
+  padding: 2px 6px; border-radius: 4px; letter-spacing: 0.1em;
+  color: var(--ql-text-muted); background: rgba(255,255,255,0.05); border: 1px solid var(--ql-border);
+}
+.ql-badge-pro-header {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 800;
+  padding: 2px 6px; border-radius: 4px; letter-spacing: 0.1em;
+  color: var(--ql-accent); background: rgba(239,68,68,0.10); border: 1px solid rgba(239,68,68,0.25);
+}
+.ql-icon-btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; background: transparent;
+  color: var(--ql-text-dim); border-radius: 7px; cursor: pointer;
+  transition: all 0.18s ease;
+}
+.ql-icon-btn:hover { color: var(--ql-text); background: var(--ql-surface); }
+.ql-minimize-btn { background: transparent; border: 0; color: var(--ql-text-dim); cursor: pointer; font-size: 14px; padding: 4px 8px; }
+.ql-minimize-btn:hover { color: var(--ql-text); }
+.ql-notif-badge {
+  position: absolute; top: 0; right: 0;
+  background: var(--ql-accent); color: #fff; font-size: 8px; font-weight: 800;
+  min-width: 14px; height: 14px; border-radius: 99px; display: inline-flex;
+  align-items: center; justify-content: center; padding: 0 3px;
+  box-shadow: 0 0 6px rgba(239,68,68,0.6);
+}
+
+/* ===== BODY ===== */
+#ql-body {
+  position: relative;
+  flex: 1; overflow-y: auto; overflow-x: hidden;
+  padding: 14px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+#ql-body::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.03) 1px, transparent 0);
+  background-size: 18px 18px; z-index: 0;
+}
+#ql-body > * { position: relative; z-index: 1; }
+
+/* ===== LICENSE GATE ===== */
+.ql-license-gate { padding: 24px 12px; text-align: center; }
+.ql-lock-icon { margin-bottom: 10px; display: flex; align-items: center; justify-content: center; min-height: 36px; }
+.ql-lock-icon .ql-lock-default { font-size: 36px; line-height: 1; }
+.ql-lock-icon img { display: block; }
+.ql-gate-title { font-size: 15px; font-weight: 800; margin: 0 0 4px; }
+.ql-gate-desc { font-size: 11px; color: var(--ql-text-muted); margin: 0 0 14px; }
+.ql-field { margin-bottom: 10px; }
+.ql-field input {
+  width: 100%; padding: 11px 12px; border-radius: 10px;
+  background: rgba(0,0,0,0.4); border: 1px solid var(--ql-border-2); color: var(--ql-text);
+  font-family: 'JetBrains Mono', monospace; font-size: 12px; outline: none;
+  transition: all 0.18s ease;
+}
+.ql-field input:focus { border-color: rgba(239,68,68,0.5); box-shadow: 0 0 0 3px rgba(239,68,68,0.12); }
+#ql-validate-btn {
+  width: 100%; padding: 11px 14px; border: 0; cursor: pointer;
+  background: var(--ql-accent); color: #fff; font-weight: 800; font-size: 12px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  border-radius: 10px; box-shadow: 0 8px 22px -8px rgba(239,68,68,0.6);
+  transition: all 0.18s ease;
+}
+#ql-validate-btn:hover { background: #f05050; transform: translateY(-1px); }
+.ql-gate-divider { display: flex; align-items: center; margin: 14px 0 0; color: var(--ql-text-dim); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; font-family: 'JetBrains Mono', monospace; }
+.ql-gate-divider::before, .ql-gate-divider::after { content: ''; flex: 1; height: 1px; background: var(--ql-border); margin: 0 8px; }
+#ql-license-log { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ql-text-muted); margin-top: 8px; }
+
+/* ===== PROFILE / SYNC CARD ===== */
+.ql-profile-card {
+  padding: 12px 14px; border-radius: var(--ql-radius);
+  background: var(--ql-surface); border: 1px solid var(--ql-border);
+}
+.ql-profile-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ql-profile-info { display: flex; align-items: center; gap: 8px; }
+.ql-profile-name { font-size: 12px; font-weight: 800; letter-spacing: 0.04em; }
+.ql-status-badge, .ql-badge-pro, .ql-badge-test {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 800;
+  padding: 2px 6px; border-radius: 4px; letter-spacing: 0.1em;
+}
+.ql-badge-pro { color: var(--ql-success); background: rgba(16,185,129,0.10); border: 1px solid rgba(16,185,129,0.25); }
+.ql-badge-test { color: var(--ql-warn); background: rgba(245,158,11,0.10); border: 1px solid rgba(245,158,11,0.25); }
+.ql-sync-status {
+  display: flex; align-items: center; gap: 6px; margin-top: 8px;
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ql-text-muted);
+}
+.ql-sync-text::before {
+  content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 99px;
+  background: var(--ql-warn); margin-right: 6px; vertical-align: middle;
+  box-shadow: 0 0 8px currentColor;
+}
+.ql-sync-ok, .ql-sync-ok .ql-sync-text { color: var(--ql-success); }
+.ql-sync-ok .ql-sync-text::before { background: var(--ql-success); animation: ql-pulse 1.6s ease-in-out infinite; }
+.ql-sync-waiting .ql-sync-text::before { animation: ql-pulse 1.6s ease-in-out infinite; }
+@keyframes ql-pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+/* ===== TABS ===== */
+.ql-tabs { display: flex; gap: 4px; padding: 4px; background: rgba(0,0,0,0.3); border-radius: 10px; border: 1px solid var(--ql-border); }
+.ql-tab {
+  flex: 1; padding: 8px 10px; border: 0; cursor: pointer; background: transparent;
+  color: var(--ql-text-dim); font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  border-radius: 7px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  transition: all 0.18s ease;
+}
+.ql-tab:hover { color: var(--ql-text); }
+.ql-tab-active { color: #fff; background: rgba(239,68,68,0.14); box-shadow: inset 0 0 0 1px rgba(239,68,68,0.3); }
+.ql-tab-badge {
+  background: var(--ql-accent); color: #fff; font-size: 9px; font-weight: 800;
+  min-width: 16px; height: 16px; padding: 0 5px; border-radius: 99px;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+/* ===== TEXTAREA ===== */
+#ql-msg {
+  width: 100%; min-height: 86px; padding: 12px 14px;
+  background: rgba(0,0,0,0.4); border: 1px solid var(--ql-border-2); border-radius: var(--ql-radius);
+  color: var(--ql-text); font-family: inherit; font-size: 13px; resize: vertical; outline: none;
+  transition: all 0.18s ease;
+}
+#ql-msg::placeholder { color: var(--ql-text-dim); }
+#ql-msg:focus { border-color: rgba(239,68,68,0.5); box-shadow: 0 0 0 3px rgba(239,68,68,0.12); background: rgba(0,0,0,0.55); }
+
+/* ===== ACTION BAR ===== */
+.ql-action-bar {
+  display: flex; align-items: center; gap: 6px; padding: 6px;
+  background: var(--ql-surface); border: 1px solid var(--ql-border); border-radius: 12px;
+  flex-wrap: nowrap;
+}
+.ql-action-left { display: inline-flex; align-items: center; gap: 8px; padding: 0 4px; flex: 0 1 auto; min-width: 0; }
+.ql-action-left .ql-toggle-label-inline { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ql-action-center { display: inline-flex; align-items: center; gap: 2px; flex: 1 1 0; min-width: 0; overflow: hidden; justify-content: flex-start; }
+.ql-action-right-send { display: inline-flex; flex: 0 0 auto; margin-left: auto; }
+.ql-toggle { position: relative; width: 30px; height: 16px; display: inline-block; cursor: pointer; }
+.ql-toggle input { display: none; }
+.ql-toggle-slider {
+  position: absolute; inset: 0; background: rgba(255,255,255,0.10); border-radius: 99px;
+  transition: background 0.2s ease;
+}
+.ql-toggle-slider::before {
+  content: ''; position: absolute; left: 2px; top: 2px; width: 12px; height: 12px;
+  background: rgba(255,255,255,0.6); border-radius: 99px; transition: all 0.22s ease;
+}
+.ql-toggle input:checked + .ql-toggle-slider { background: rgba(239,68,68,0.5); }
+.ql-toggle input:checked + .ql-toggle-slider::before { left: 16px; background: #fff; }
+.ql-toggle-label-inline { font-size: 10px; font-weight: 700; color: var(--ql-text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+.ql-tool-btn, .ql-attach-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 8px; border: 0; cursor: pointer;
+  background: transparent; color: var(--ql-text-muted);
+  transition: all 0.18s ease;
+}
+.ql-tool-btn:hover, .ql-attach-btn:hover { color: var(--ql-accent); background: rgba(239,68,68,0.08); }
+.ql-tool-loading { animation: ql-spin 1s linear infinite; }
+@keyframes ql-spin { to { transform: rotate(360deg); } }
+.ql-recording { color: var(--ql-accent) !important; animation: ql-pulse 1s ease-in-out infinite; }
+
+.ql-send-btn {
+  padding: 8px 14px; border: 0; cursor: pointer; white-space: nowrap;
+  background: var(--ql-accent); color: #fff; font-weight: 800; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.06em; border-radius: 9px;
+  box-shadow: 0 6px 18px -6px rgba(239,68,68,0.55);
+  transition: all 0.18s ease;
+}
+.ql-send-btn:hover { background: #f05050; transform: translateY(-1px); }
+.ql-send-btn:active { transform: scale(0.96); }
+.ql-sending { opacity: 0.6; pointer-events: none; }
+
+/* ===== LOG ===== */
+#ql-log { font-family: 'JetBrains Mono', monospace; font-size: 10px; padding: 0 4px; }
+.ql-log-info { color: var(--ql-text-muted); }
+.ql-log-success { color: var(--ql-success); }
+.ql-log-error { color: var(--ql-accent); }
+
+/* ===== SECONDARY ACTION BUTTONS ===== */
+.ql-watermark-btn, .ql-shield-btn, .ql-native-chat-btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; padding: 11px 14px; border-radius: 11px; cursor: pointer;
+  background: var(--ql-surface); border: 1px solid var(--ql-border);
+  color: var(--ql-text-muted); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  transition: all 0.18s ease;
+  margin-top: 14px !important;
+}
+.ql-watermark-btn:hover, .ql-shield-btn:hover, .ql-native-chat-btn:hover {
+  color: var(--ql-text); background: var(--ql-surface-2); border-color: rgba(239,68,68,0.25);
+  transform: translateY(-1px);
+}
+.ql-shield-active { color: var(--ql-success) !important; border-color: rgba(16,185,129,0.35) !important; background: rgba(16,185,129,0.08) !important; }
+.ql-native-send-active { color: var(--ql-accent) !important; border-color: rgba(239,68,68,0.35) !important; }
+.ql-migrate-cloud-btn { position: relative; overflow: hidden; box-shadow: 0 10px 28px -18px rgba(239,68,68,0.8), inset 0 1px 0 rgba(255,255,255,0.08); }
+.ql-migrate-cloud-btn::before { content: ''; position: absolute; inset: -40% -70%; background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,0.22) 50%, transparent 65%); transform: translateX(-55%); transition: transform 0.65s cubic-bezier(0.22,1,0.36,1); pointer-events: none; }
+.ql-migrate-cloud-btn:hover::before { transform: translateX(55%); }
+.ql-migrate-cloud-btn:hover { border-color: rgba(239,68,68,0.65) !important; color: #fff !important; box-shadow: 0 14px 34px -18px rgba(239,68,68,0.95), 0 0 0 1px rgba(239,68,68,0.18); }
+.ql-native-badge {
+  position: absolute; top: 8px; right: 12px; z-index: 50;
+  padding: 3px 10px; font-size: 10px; font-weight: 700;
+  background: linear-gradient(135deg, #a855f7, #ef4444);
+  color: #fff; border-radius: 99px;
+  font-family: 'JetBrains Mono', monospace; letter-spacing: 0.04em;
+  box-shadow: 0 2px 10px rgba(168,85,247,0.4);
+  pointer-events: none;
+}
+.ql-native-return-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  margin: 12px auto 0; padding: 8px 18px;
+  background: rgba(168,85,247,0.12);
+  border: 1px solid rgba(168,85,247,0.4);
+  color: #fca5a5; border-radius: 99px;
+  font-size: 12px; font-weight: 700; cursor: pointer;
+  font-family: inherit; letter-spacing: 0.02em;
+  transition: all 0.18s ease;
+  position: relative; left: 50%; transform: translateX(-50%);
+}
+.ql-native-return-btn:hover { background: rgba(168,85,247,0.22); color: #fff; }
+
+/* ===== SHORTCUTS ===== */
+.ql-shortcuts-section { padding: 4px 0; }
+.ql-shortcuts-title {
+  display: block; font-family: 'JetBrains Mono', monospace; font-size: 9px;
+  letter-spacing: 0.2em; color: var(--ql-text-dim); margin: 4px 2px 8px;
+}
+.ql-shortcuts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.ql-chip {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  padding: 10px 6px; border-radius: 10px; cursor: pointer;
+  background: var(--ql-surface); border: 1px solid var(--ql-border);
+  color: var(--ql-text-muted); font-size: 10px; font-weight: 600;
+  transition: all 0.18s ease;
+}
+.ql-chip:hover { color: var(--ql-text); background: var(--ql-surface-2); border-color: rgba(239,68,68,0.3); transform: translateY(-1px); }
+
+/* ===== AUTO-APPROVE CARD ===== */
+.ql-auto-approve-card {
+  position: relative; display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px; border-radius: 12px; overflow: hidden;
+  background: linear-gradient(135deg, rgba(239,68,68,0.06), rgba(16,185,129,0.04));
+  border: 1px solid var(--ql-border-2);
+}
+.ql-aa-glow { position: absolute; inset: -50%; background: radial-gradient(circle, rgba(239,68,68,0.15), transparent 60%); pointer-events: none; opacity: 0; transition: opacity 0.3s; }
+.ql-aa-on .ql-aa-glow { opacity: 1; }
+.ql-aa-icon-wrap {
+  width: 36px; height: 36px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(239,68,68,0.12); color: var(--ql-accent); flex-shrink: 0;
+}
+.ql-aa-on .ql-aa-icon-wrap { background: rgba(16,185,129,0.15); color: var(--ql-success); }
+.ql-aa-content { flex: 1; min-width: 0; }
+.ql-aa-title-row { display: flex; align-items: center; gap: 6px; }
+.ql-aa-title { font-size: 12px; font-weight: 800; }
+.ql-aa-desc { display: block; font-size: 10px; color: var(--ql-text-muted); margin-top: 2px; }
+.ql-aa-pill, .ql-aa-pill-mini {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 800;
+  padding: 2px 6px; border-radius: 4px; background: rgba(255,255,255,0.06); color: var(--ql-text-muted);
+}
+.ql-aa-pill-mini-on, .ql-aa-on .ql-aa-pill { background: rgba(16,185,129,0.18); color: var(--ql-success); }
+.ql-aa-switch { position: relative; width: 36px; height: 20px; cursor: pointer; flex-shrink: 0; }
+.ql-aa-switch input { display: none; }
+.ql-aa-track { position: absolute; inset: 0; background: rgba(255,255,255,0.10); border-radius: 99px; transition: background 0.2s; }
+.ql-aa-thumb { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 99px; background: #fff; transition: all 0.22s; }
+.ql-aa-switch input:checked + .ql-aa-track { background: var(--ql-success); }
+.ql-aa-switch input:checked + .ql-aa-track .ql-aa-thumb { left: 18px; }
+
+/* ===== ATTACHMENTS ===== */
+.ql-attach-preview, .ql-attach-bar { display: flex; flex-direction: column; gap: 6px; padding: 8px; background: var(--ql-surface); border: 1px solid var(--ql-border); border-radius: 10px; }
+.ql-attach-item { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 8px; background: rgba(0,0,0,0.3); }
+.ql-attach-thumb { width: 30px; height: 30px; border-radius: 6px; object-fit: cover; }
+.ql-attach-icon { width: 30px; height: 30px; border-radius: 6px; background: rgba(239,68,68,0.1); display: inline-flex; align-items: center; justify-content: center; }
+.ql-attach-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ql-attach-name { font-size: 11px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ql-attach-size { font-size: 9px; color: var(--ql-text-muted); font-family: 'JetBrains Mono', monospace; }
+.ql-attach-count { font-size: 10px; color: var(--ql-text-muted); }
+.ql-attach-remove { width: 22px; height: 22px; border: 0; background: transparent; color: var(--ql-text-dim); cursor: pointer; border-radius: 6px; }
+.ql-attach-remove:hover { color: var(--ql-accent); background: rgba(239,68,68,0.08); }
+.ql-attach-uploading { opacity: 0.5; }
+
+/* ===== DRAG OVERLAY ===== */
+.ql-drag-overlay { position: absolute; inset: 0; background: rgba(12,12,14,0.78); display: flex; align-items: center; justify-content: center; z-index: 100; pointer-events: none; }
+.ql-drag-overlay-inner { padding: 30px 40px; border: 2px dashed var(--ql-accent); border-radius: 16px; color: var(--ql-text); font-weight: 700; }
+
+/* ===== NOTIFICATIONS PANEL ===== */
+.ql-notif-panel {
+  position: absolute; top: 50px; right: 8px; left: 8px; z-index: 60;
+  background: rgba(12,12,14,0.97); backdrop-filter: blur(16px);
+  border: 1px solid var(--ql-border-2); border-radius: 14px; overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.5);
+  animation: ql-fade 0.2s ease;
+}
+@keyframes ql-fade { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.ql-notif-header { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--ql-border); font-weight: 700; font-size: 12px; }
+.ql-notif-close-btn { background: transparent; border: 0; color: var(--ql-text-muted); cursor: pointer; font-size: 14px; }
+.ql-notif-list { max-height: 350px; overflow-y: auto; padding: 8px; }
+.ql-notif-item { padding: 10px 12px; border-radius: 10px; background: var(--ql-surface); margin-bottom: 6px; }
+.ql-notif-item-title { font-size: 12px; font-weight: 700; }
+.ql-notif-item-msg { font-size: 11px; color: var(--ql-text-muted); margin-top: 2px; }
+.ql-notif-item-date { font-size: 9px; color: var(--ql-text-dim); margin-top: 4px; font-family: 'JetBrains Mono', monospace; }
+.ql-notif-link { display: inline-block; font-size: 10px; color: var(--ql-accent); margin-top: 4px; text-decoration: none; }
+.ql-notif-empty { text-align: center; color: var(--ql-text-muted); font-size: 11px; padding: 20px; }
+
+/* ===== TRIAL COUNTDOWN ===== */
+.ql-trial-countdown { margin-top: 8px; }
+.ql-countdown-row { display: flex; align-items: center; gap: 6px; font-size: 10px; color: var(--ql-text-muted); font-family: 'JetBrains Mono', monospace; }
+.ql-countdown-icon { font-size: 12px; }
+.ql-countdown-label { flex: 1; }
+.ql-countdown-time { color: var(--ql-text); font-weight: 700; }
+.ql-countdown-expired { color: var(--ql-accent); }
+.ql-trial-bar { height: 4px; background: rgba(255,255,255,0.08); border-radius: 99px; overflow: hidden; margin-top: 4px; }
+.ql-trial-bar-fill { height: 100%; background: linear-gradient(90deg, var(--ql-success), #34d399); transition: width 0.4s ease; }
+.ql-bar-urgent { background: linear-gradient(90deg, var(--ql-warn), var(--ql-accent)) !important; }
+.ql-bar-expired { background: var(--ql-accent) !important; }
+
+/* ===== FOOTER ===== */
+.ql-footer {
+  padding: 10px 14px; background: rgba(5,5,6,0.85); border-top: 1px solid var(--ql-border);
+  display: flex; flex-direction: column; gap: 6px;
+}
+.ql-footer-row { display: flex; align-items: center; justify-content: space-between; }
+.ql-support-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 10px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--ql-text-dim); text-decoration: none;
+  transition: color 0.18s ease;
+}
+.ql-support-link:hover { color: var(--ql-text); }
+.ql-footer-version { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--ql-text-dim); padding: 3px 7px; border: 1px solid var(--ql-border); border-radius: 4px; }
+.ql-badge-mz { display: block; text-align: center; font-size: 9px; color: var(--ql-text-dim); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.1em; }
+
+/* ===== RESIZE HANDLE ===== */
+.ql-resize-handle {
+  position: absolute; right: 0; bottom: 0; width: 14px; height: 14px;
+  cursor: nwse-resize; background:
+    linear-gradient(135deg, transparent 50%, var(--ql-text-dim) 50%, var(--ql-text-dim) 60%, transparent 60%, transparent 70%, var(--ql-text-dim) 70%, var(--ql-text-dim) 80%, transparent 80%);
+  opacity: 0.6;
+}
+
+/* ===== ALERTS (top toast inside the floating box) ===== */
+.ql-custom-alert {
+  position: absolute; top: 12px; left: 12px; right: 12px;
+  background: linear-gradient(135deg, rgba(20,20,28,0.98), rgba(12,12,16,0.98));
+  border: 1px solid rgba(168,85,247,0.45);
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex; align-items: center; justify-content: flex-start;
+  z-index: 2147483646;
+  box-shadow: 0 12px 36px -8px rgba(0,0,0,0.7), 0 0 24px -6px rgba(168,85,247,0.4);
+  animation: ql-alert-slide 0.25s ease-out;
+  pointer-events: auto;
+}
+@keyframes ql-alert-slide { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+.ql-alert-content { display: flex; align-items: center; gap: 10px; width: 100%; background: transparent; border: 0; padding: 0; max-width: none; text-align: left; }
+.ql-alert-icon { font-size: 22px; margin: 0; line-height: 1; flex-shrink: 0; }
+.ql-alert-title { font-size: 12px; font-weight: 800; color: var(--ql-text); margin: 0 0 2px; }
+.ql-alert-message { font-size: 11px; color: var(--ql-text-muted); margin: 0; line-height: 1.35; }
+.ql-alert-text-wrap { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ql-alert-ok-btn { display: none !important; }
+
+/* ===== SWEETALERT ===== */
+.ql-sweetalert-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; z-index: 2147483646; padding: 20px; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+.ql-sweetalert-visible { opacity: 1; pointer-events: auto; }
+.ql-sweetalert-box { background: var(--ql-bg); border: 1px solid var(--ql-border-2); border-radius: 16px; padding: 28px; text-align: center; max-width: 360px; color: var(--ql-text); }
+.ql-sweetalert-icon { font-size: 48px; margin-bottom: 10px; }
+.ql-sweetalert-title { font-size: 18px; font-weight: 800; margin: 0 0 6px; }
+.ql-sweetalert-text { font-size: 12px; color: var(--ql-text-muted); margin: 0 0 16px; }
+.ql-sweetalert-actions { display: flex; gap: 8px; }
+.ql-sweetalert-btn { flex: 1; padding: 10px 14px; border: 0; border-radius: 9px; font-weight: 700; font-size: 12px; cursor: pointer; transition: all 0.18s; }
+.ql-sweetalert-btn-primary { background: var(--ql-accent); color: #fff; }
+.ql-sweetalert-btn-secondary { background: var(--ql-surface); color: var(--ql-text); border: 1px solid var(--ql-border); }
+.ql-sweetalert-btn:hover { transform: translateY(-1px); }
+
+/* ===== SHIELD OVERLAY ===== */
+.ql-shield-overlay {
+  position: absolute; inset: 0;
+  background: rgba(10,10,15,0.94);
+  backdrop-filter: blur(8px);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  z-index: 50; gap: 6px;
+  border-radius: inherit;
+  border: 1px solid rgba(168,85,247,0.35);
+}
+.ql-shield-overlay svg { width: 28px; height: 28px; color: #a855f7; }
+.ql-shield-overlay-text { color: #fff; font-size: 13px; font-weight: 800; }
+.ql-shield-overlay-sub { color: var(--ql-text-muted); font-size: 11px; }
+
+/* ===== MODO PLANO MODAL ===== */
+.ql-modo-plano-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; z-index: 2147483645; padding: 16px; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+.ql-modo-plano-visible { opacity: 1; pointer-events: auto; }
+.ql-modo-plano-modal { background: var(--ql-bg); border: 1px solid var(--ql-border-2); border-radius: 16px; max-width: 360px; width: 100%; padding: 22px; color: var(--ql-text); }
+.ql-modo-plano-icon { font-size: 32px; text-align: center; margin-bottom: 6px; }
+.ql-modo-plano-title { font-size: 15px; font-weight: 800; text-align: center; }
+.ql-modo-plano-body { font-size: 12px; color: var(--ql-text-muted); margin: 10px 0; }
+.ql-modo-plano-steps { margin: 10px 0; }
+.ql-modo-plano-step { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--ql-border); }
+.ql-modo-plano-step-num { width: 22px; height: 22px; border-radius: 50%; background: var(--ql-accent); color: #fff; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.ql-modo-plano-step-text { font-size: 11px; }
+.ql-modo-plano-check { color: var(--ql-success); }
+.ql-modo-plano-btn { width: 100%; padding: 10px; background: var(--ql-accent); color: #fff; border: 0; border-radius: 9px; font-weight: 700; cursor: pointer; margin-top: 10px; }
+
+/* ===== NATIVE TOAST ===== */
+.ql-native-toast { position: fixed; top: 24px; left: 50%; padding: 12px 22px; border-radius: 10px; font-size: 12px; font-weight: 700; z-index: 2147483647; opacity: 0; transform: translate(-50%, -10px); transition: all 0.25s; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.6); text-align: center; }
+.ql-native-toast-visible { opacity: 1; transform: translate(-50%, 0); }
+.ql-native-toast-success { background: var(--ql-success); color: #fff; }
+.ql-native-toast-error { background: var(--ql-accent); color: #fff; }
+.ql-native-sending { opacity: 0.6; pointer-events: none; }
+.ql-native-sending-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; }
+
+/* ===== PAYMENT (PACKAGES) ===== */
+.ql-pay-section { display: flex; flex-direction: column; gap: 10px; }
+.ql-pay-title { font-size: 14px; font-weight: 800; text-align: center; margin-bottom: 6px; }
+.ql-packages-list { display: flex; flex-direction: column; gap: 8px; }
+.ql-pay-loading { text-align: center; padding: 30px; color: var(--ql-text-muted); font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+.ql-pay-error { color: var(--ql-accent); text-align: center; padding: 14px; font-size: 11px; }
+.ql-pay-success { color: var(--ql-success); text-align: center; padding: 14px; font-size: 11px; }
+.ql-pay-info { font-size: 11px; color: var(--ql-text-muted); }
+.ql-pay-hint { font-size: 10px; color: var(--ql-text-dim); margin-top: 4px; }
+.ql-pay-field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+.ql-pay-field input { padding: 10px 12px; background: rgba(0,0,0,0.4); border: 1px solid var(--ql-border-2); border-radius: 9px; color: var(--ql-text); outline: none; font-size: 12px; }
+.ql-pay-field input:focus { border-color: rgba(239,68,68,0.5); }
+.ql-pay-methods { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-bottom: 8px; }
+.ql-method-btn { padding: 10px; background: var(--ql-surface); border: 1px solid var(--ql-border); border-radius: 9px; color: var(--ql-text-muted); font-size: 11px; font-weight: 700; cursor: pointer; transition: all 0.18s; }
+.ql-method-btn:hover { color: var(--ql-text); }
+.ql-method-active { background: rgba(239,68,68,0.10); border-color: rgba(239,68,68,0.35); color: var(--ql-accent); }
+.ql-pay-log { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ql-text-muted); margin-top: 6px; }
+
+.ql-pkg-card { position: relative; padding: 14px; border-radius: 12px; background: var(--ql-surface); border: 1px solid var(--ql-border); transition: all 0.18s; }
+.ql-pkg-card:hover { border-color: rgba(239,68,68,0.25); transform: translateY(-1px); }
+.ql-pkg-highlight { border-color: rgba(239,68,68,0.4); background: linear-gradient(135deg, rgba(239,68,68,0.06), transparent); }
+.ql-pkg-popular { position: absolute; top: -8px; right: 10px; font-size: 9px; font-weight: 800; background: var(--ql-accent); color: #fff; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.1em; }
+.ql-pkg-name { font-size: 13px; font-weight: 800; }
+.ql-pkg-price { font-size: 22px; font-weight: 900; margin: 4px 0; color: var(--ql-accent); font-family: 'JetBrains Mono', monospace; }
+.ql-pkg-price span { font-size: 11px; color: var(--ql-text-muted); font-weight: 600; }
+.ql-pkg-duration { font-size: 11px; color: var(--ql-text-muted); }
+.ql-pkg-features { list-style: none; padding: 0; margin: 8px 0; font-size: 11px; color: var(--ql-text-muted); }
+.ql-pkg-features li { padding: 3px 0; padding-left: 16px; position: relative; }
+.ql-pkg-features li::before { content: 'â'; position: absolute; left: 0; color: var(--ql-success); }
+.ql-pkg-select-btn, .ql-pkg-select-btn, .ql-buy-btn, .ql-confirm-pay-btn, .ql-btn-primary { width: 100%; padding: 10px; background: var(--ql-accent); color: #fff; border: 0; border-radius: 9px; font-weight: 800; font-size: 11px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.06em; transition: all 0.18s; }
+.ql-pkg-select-btn:hover, .ql-buy-btn:hover, .ql-confirm-pay-btn:hover, .ql-btn-primary:hover { background: #f05050; transform: translateY(-1px); }
+.ql-selected-pkg { padding: 10px; background: var(--ql-surface); border: 1px solid var(--ql-border); border-radius: 9px; font-size: 11px; margin-bottom: 8px; }
+
+/* ===== CHAT HISTORY ===== */
+.ql-chat-empty { text-align: center; padding: 30px 20px; color: var(--ql-text-muted); font-size: 11px; }
+.ql-chat-messages { display: flex; flex-direction: column; gap: 8px; }
+.ql-chat-date-divider { display: flex; align-items: center; justify-content: center; margin: 6px 0; }
+.ql-chat-date-label { font-size: 9px; font-family: 'JetBrains Mono', monospace; color: var(--ql-text-dim); padding: 3px 9px; background: var(--ql-surface); border-radius: 99px; }
+.ql-chat-bubble { padding: 10px 12px; background: var(--ql-surface); border: 1px solid var(--ql-border); border-radius: 10px 10px 10px 2px; font-size: 11px; }
+.ql-chat-meta { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 9px; color: var(--ql-text-dim); font-family: 'JetBrains Mono', monospace; }
+.ql-chat-status-ok { color: var(--ql-success); }
+.ql-chat-status-err { color: var(--ql-accent); }
+.ql-chat-time { margin-left: auto; }
+.ql-chat-actions { display: flex; align-items: center; justify-content: space-between; padding-top: 8px; border-top: 1px solid var(--ql-border); margin-top: 6px; }
+.ql-chat-count { font-size: 10px; color: var(--ql-text-muted); }
+.ql-chat-clear { background: transparent; border: 1px solid var(--ql-border); color: var(--ql-text-muted); padding: 5px 10px; border-radius: 7px; font-size: 10px; cursor: pointer; }
+.ql-chat-clear:hover { color: var(--ql-accent); border-color: rgba(239,68,68,0.3); }
+
+/* ===== SPINNER ===== */
+.ql-spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid var(--ql-border-2); border-top-color: var(--ql-accent); border-radius: 50%; animation: ql-spin 0.8s linear infinite; }
+
+/* ===== SCROLLBAR ===== */
+#ql-floating ::-webkit-scrollbar { width: 6px; height: 6px; }
+#ql-floating ::-webkit-scrollbar-track { background: transparent; }
+#ql-floating ::-webkit-scrollbar-thumb { background: var(--ql-border-2); border-radius: 99px; }
+#ql-floating ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.18); }
+
+/* ===== LIGHT THEME ===== */
+#ql-floating.ql-light {
+  --ql-bg: #fafafa; --ql-bg-2: #fff;
+  --ql-surface: rgba(0,0,0,0.03); --ql-surface-2: rgba(0,0,0,0.05);
+  --ql-border: rgba(0,0,0,0.06); --ql-border-2: rgba(0,0,0,0.10);
+  --ql-text: #1a1a1c; --ql-text-muted: rgba(0,0,0,0.55); --ql-text-dim: rgba(0,0,0,0.35);
+}
+
+/* ===== ONBOARDING TOOLTIP ===== */
+.ql-onboarding-tooltip {
+  width: 300px;
+  background: linear-gradient(135deg, #1a1530 0%, #0f0a1f 100%);
+  border: 1px solid rgba(168,85,247,0.55);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: 0 20px 50px -10px rgba(0,0,0,0.75), 0 0 30px -4px rgba(168,85,247,0.55);
+  color: #f5f3ff;
+  font-family: 'Inter', -apple-system, sans-serif;
+  animation: ql-onb-pop 0.35s cubic-bezier(0.18,0.89,0.32,1.28);
+}
+@keyframes ql-onb-pop { from { opacity: 0; transform: translateY(-10px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.ql-onb-arrow {
+  position: absolute; top: -8px; width: 16px; height: 16px;
+  background: linear-gradient(135deg, #1a1530, #1a1530);
+  border-left: 1px solid rgba(168,85,247,0.55);
+  border-top: 1px solid rgba(168,85,247,0.55);
+  transform: rotate(45deg);
+}
+.ql-onb-title { font-size: 13px; font-weight: 800; color: #fca5a5; margin-bottom: 6px; }
+.ql-onb-msg { font-size: 12px; line-height: 1.45; color: rgba(245,243,255,0.85); margin-bottom: 12px; }
+.ql-onb-actions { display: flex; gap: 8px; }
+.ql-onb-btn-primary {
+  flex: 1; padding: 8px 12px; border-radius: 8px;
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  border: 0; color: #fff; font-size: 12px; font-weight: 700; cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.ql-onb-btn-primary:hover { transform: translateY(-1px); box-shadow: 0 6px 18px -4px rgba(168,85,247,0.6); }
+.ql-onb-btn-secondary {
+  padding: 8px 12px; border-radius: 8px;
+  background: transparent; border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.7); font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.ql-onb-btn-secondary:hover { background: rgba(255,255,255,0.05); color: #fff; }
+.ql-onb-pulse { animation: ql-onb-pulse 1.6s ease-in-out infinite; border-radius: 8px; }
+@keyframes ql-onb-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(168,85,247,0.7); }
+  50%      { box-shadow: 0 0 0 8px rgba(168,85,247,0); }
+}
+
+/* Enter-send collapsible */
+.ql-enter-collapser { display:flex; flex-direction:column; align-items:center; margin-top:6px; }
+.ql-enter-collapse-btn {
+  width: 28px; height: 22px; border-radius: 8px;
+  background: rgba(255,255,255,0.04); border: 1px solid var(--ql-border);
+  color: var(--ql-text-muted); cursor: pointer; display:flex; align-items:center; justify-content:center;
+  transition: transform 0.25s ease, background 0.2s ease, color 0.2s ease;
+}
+.ql-enter-collapse-btn:hover { background: rgba(255,255,255,0.08); color: var(--ql-text); }
+.ql-enter-collapse-btn.ql-open { transform: rotate(180deg); }
+.ql-enter-panel {
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  margin-top:8px; padding:8px 12px; border:1px solid var(--ql-border); border-radius:10px;
+  background: rgba(255,255,255,0.03); width: fit-content;
+}
+
+/* ===== Update Blocker (popup) ===== */
+/* ===== Update lock + side notification ===== */
+.ql-upd-locked .qlF-tabs,
+.ql-upd-locked .qlF-content,
+.ql-upd-locked form,
+.ql-upd-locked .qlF-actions,
+.ql-upd-locked #ql-native-chat-btn,
+.ql-upd-locked #ql-sidepanel-btn,
+.ql-upd-locked .qlF-toolbar button:not(#ql-logout-btn){
+  pointer-events:none !important;
+  opacity:0.45 !important;
+  filter:grayscale(0.4);
+}
+/* Floating launcher lock â disable all option buttons except notifications */
+#ql-launcher.ql-upd-locked .qlL-icon:not([data-act="notif"]){
+  pointer-events:none !important;
+  opacity:0.35 !important;
+  filter:grayscale(0.85);
+  cursor:not-allowed !important;
+  position:relative;
+}
+#ql-launcher.ql-upd-locked .qlL-icon:not([data-act="notif"])::after{
+  content:"\1F512";
+  position:absolute;top:-2px;right:-2px;
+  font-size:9px;background:#FF4242;color:#fff;
+  width:14px;height:14px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 6px rgba(255,66,66,0.55);
+}
+#ql-launcher.ql-upd-locked .qlL-strip{
+  border:1px solid rgba(255,66,66,0.45);
+  box-shadow:0 0 0 1px rgba(255,66,66,0.18), 0 12px 30px -10px rgba(255,66,66,0.35);
+}
+.ql-upd-locked::before{
+  content:"\1F512 Atualiza\E7\E3o obrigat\F3ria";
+  position:absolute;top:8px;left:50%;transform:translateX(-50%);
+  background:linear-gradient(135deg,#FF4242,#FF6B6B);color:#fff;
+  font-size:10px;font-weight:800;letter-spacing:0.5px;
+  padding:4px 10px;border-radius:999px;z-index:10;
+  box-shadow:0 4px 12px -2px rgba(255,66,66,0.5);
+  pointer-events:none;
+}
+#ql-launcher.ql-upd-locked::before{ display:none; }
+@keyframes qlUpdPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,66,66,0.55)}50%{box-shadow:0 0 0 10px rgba(255,66,66,0)}}
+.ql-upd-launcher-pulse .qlL-logo{animation:qlUpdPulse 1.6s ease-out infinite;border-radius:50%}
+
+.ql-upd-sidecard{
+  position:fixed;z-index:2147483646;width:320px;max-width:calc(100vw - 24px);
+  background:linear-gradient(160deg,#000000,#0a0000);
+  border:1px solid #FF4242;border-radius:14px;padding:14px;
+  box-shadow:0 20px 60px -10px rgba(0,0,0,0.85),0 0 0 1px rgba(255,66,66,0.35),0 0 24px -4px rgba(255,66,66,0.4);
+  color:#e9ecf1;font-family:system-ui,-apple-system,sans-serif;
+  animation:qlUpdSideIn 0.25s ease-out;
+}
+@keyframes qlUpdSideIn{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
+.ql-upd-side-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ql-upd-side-icon{font-size:22px;filter:drop-shadow(0 0 8px rgba(255,66,66,0.6))}
+.ql-upd-side-title{font-size:13px;font-weight:800;color:#fff;line-height:1.2}
+.ql-upd-side-ver{font-size:11px;color:#b8b8b8;margin-top:2px}
+.ql-upd-side-ver b{color:#FF4242}
+.ql-upd-side-body{margin-bottom:10px}
+.ql-upd-side-msg{font-size:11.5px;color:#e5e5e5;margin:0 0 8px;line-height:1.45}
+.ql-upd-changelog{font-size:11px;color:#f1d4d4;background:rgba(255,66,66,0.08);border:1px solid rgba(255,66,66,0.3);border-radius:8px;padding:8px 10px;white-space:pre-line;max-height:90px;overflow-y:auto}
+.ql-upd-side-btn{display:block;width:100%;padding:10px 12px;background:linear-gradient(135deg,#FF4242,#FF6B6B);color:#fff;border:none;border-radius:10px;font-size:12.5px;font-weight:800;cursor:pointer;transition:transform 0.15s,box-shadow 0.15s;box-shadow:0 8px 20px -6px rgba(255,66,66,0.55)}
+.ql-upd-side-btn:hover{transform:translateY(-1px);box-shadow:0 12px 24px -6px rgba(255,66,66,0.7)}
+.ql-upd-side-btn:disabled{opacity:0.5;cursor:not-allowed}
+.ql-upd-side-help{margin-top:10px;font-size:11px;color:#b8b8b8}
+.ql-upd-side-help summary{cursor:pointer;color:#FF4242;font-weight:700;outline:none}
+.ql-upd-side-help ol{margin:8px 0 0;padding-left:18px;line-height:1.55}
+.ql-upd-side-help b{color:#fff}
+
+/* ============ Auto-Aprovar â Modal de confirmaÃ§Ã£o (preto/vermelho) ============ */
+.ql-aa-confirm-overlay{
+  position: fixed; inset: 0; z-index: 2147483647;
+  background: rgba(0,0,0,0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  animation: qlAaFadeIn .18s ease-out;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.ql-aa-confirm-overlay.ql-aa-confirm-closing{ animation: qlAaFadeOut .18s ease-in forwards; }
+@keyframes qlAaFadeIn{ from{opacity:0} to{opacity:1} }
+@keyframes qlAaFadeOut{ from{opacity:1} to{opacity:0} }
+@keyframes qlAaPopIn{
+  from{ opacity:0; transform: scale(.9) translateY(8px); }
+  to{ opacity:1; transform: scale(1) translateY(0); }
+}
+.ql-aa-confirm-modal{
+  position: relative;
+  width: 100%; max-width: 380px;
+  background: linear-gradient(160deg, #15090b 0%, #0a0405 100%);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: 18px;
+  padding: 26px 22px 22px;
+  box-shadow:
+    0 25px 60px rgba(0,0,0,0.65),
+    0 0 0 1px rgba(255,255,255,0.04) inset,
+    0 0 40px rgba(239,68,68,0.18);
+  color: #fff;
+  text-align: center;
+  animation: qlAaPopIn .22s cubic-bezier(.2,.9,.3,1.2);
+  overflow: hidden;
+}
+.ql-aa-confirm-glow{
+  position: absolute; top: -60px; left: 50%;
+  width: 220px; height: 220px;
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(239,68,68,0.35) 0%, transparent 70%);
+  pointer-events: none;
+}
+.ql-aa-confirm-icon{
+  position: relative;
+  width: 64px; height: 64px;
+  margin: 0 auto 14px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #dc2626, #7f1d1d);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(220,38,38,0.5), inset 0 1px 0 rgba(255,255,255,0.2);
+}
+.ql-aa-confirm-title{
+  position: relative;
+  margin: 0 0 10px;
+  font-size: 18px; font-weight: 700;
+  color: #fff; letter-spacing: -.01em;
+}
+.ql-aa-confirm-text{
+  position: relative;
+  margin: 0 0 10px;
+  font-size: 13px; line-height: 1.5;
+  color: #d4d4d8;
+}
+.ql-aa-confirm-text strong{ color:#fca5a5; font-weight:600; }
+.ql-aa-confirm-sub{
+  position: relative;
+  margin: 0 0 18px;
+  font-size: 13px; font-weight: 600;
+  color: #fff;
+}
+.ql-aa-confirm-actions{
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.ql-aa-btn{
+  appearance: none; border: 0; cursor: pointer;
+  padding: 11px 14px; border-radius: 11px;
+  font-size: 13px; font-weight: 600;
+  font-family: inherit;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.ql-aa-btn:active{ transform: translateY(1px); }
+.ql-aa-btn-cancel{
+  background: #1f1f23;
+  color: #e4e4e7;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.ql-aa-btn-cancel:hover{ background:#2a2a2f; }
+.ql-aa-btn-confirm{
+  background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(220,38,38,0.45);
+}
+.ql-aa-btn-confirm:hover{
+  box-shadow: 0 8px 22px rgba(220,38,38,0.6);
+  filter: brightness(1.05);
+}
+
+/* ============================================================
+   LAUNCHER COMPACTO (logo flutuante + barra vertical de Ã­cones)
+   ============================================================ */
+#ql-launcher{
+  position: fixed;
+  z-index: 2147483646;
+  width: 52px;
+  height: 52px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  user-select: none;
+}
+#ql-launcher .qlL-strip{
+  position: absolute;
+  right: 0;
+  bottom: 62px;
+  box-sizing: border-box;
+  width: 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 6px;
+  max-height: calc(100vh - 96px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: rgba(10,10,12,0.78);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 30px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px -10px rgba(0,0,0,0.6), inset 0 0 0 1px rgba(255,255,255,0.04);
+  transform: translateY(8px) scale(0.85);
+  opacity: 0;
+  pointer-events: none;
+  transition: width .28s cubic-bezier(.22,1,.36,1), transform .22s cubic-bezier(.2,.9,.3,1.2), opacity .18s ease;
+  transform-origin: bottom center;
+}
+#ql-launcher .qlL-strip::-webkit-scrollbar{ width: 0; height: 0; }
+#ql-launcher.qlL-flip-down .qlL-strip{
+  bottom: auto;
+  top: 62px;
+  transform-origin: top center;
+}
+/* Ancorar Ã  esquerda quando o fab estÃ¡ no lado esquerdo da tela,
+   para o painel expandido nÃ£o sair da viewport. */
+#ql-launcher.qlL-anchor-left .qlL-strip{
+  right: auto;
+  left: 0;
+}
+#ql-launcher.qlL-open .qlL-strip{
+  transform: translateY(0) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+}
+#ql-launcher .qlL-icon{
+  position: relative;
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+  color: #d4d4d8;
+  cursor: pointer;
+  transition: transform .15s ease, background .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+#ql-launcher .qlL-icon:hover{
+  transform: translateY(-1px);
+  background: rgba(255,255,255,0.09);
+  color: #fff;
+  border-color: rgba(255,255,255,0.18);
+}
+#ql-launcher .qlL-icon.qlL-on{
+  color: #4ade80;
+  border-color: rgba(74,222,128,0.55);
+  background: rgba(34,197,94,0.12);
+  box-shadow: 0 0 0 1px rgba(74,222,128,0.25), 0 0 18px -2px rgba(74,222,128,0.45);
+}
+#ql-launcher .qlL-icon.qlL-busy{
+  opacity: .55;
+  pointer-events: none;
+  animation: qlL-pulse 1s ease-in-out infinite;
+}
+#ql-launcher .qlL-icon .qlL-dot{ display: none; }
+
+/* ============================================================
+   Expand toggle + labels (modo expandido)
+   ============================================================ */
+/* Toggle (colapsado): chevron minimalista sem caixa */
+#ql-launcher .qlL-expand-toggle{
+  position: relative;
+  width: 28px; height: 22px;
+  display: grid; place-items: center;
+  grid-auto-flow: column;
+  gap: 6px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(255,255,255,0.55);
+  cursor: pointer;
+  margin: 0 auto 4px;
+  overflow: hidden;
+  transition: width .32s cubic-bezier(.2,.9,.3,1.3), color .2s ease, background .2s ease;
+  box-shadow: none;
+}
+#ql-launcher .qlL-expand-toggle:hover{
+  color: #fff;
+  background: rgba(255,255,255,0.06);
+}
+#ql-launcher .qlL-expand-toggle .qlL-exp-ico{
+  transition: transform .32s cubic-bezier(.2,.9,.3,1.3);
+}
+#ql-launcher .qlL-expand-toggle .qlL-exp-label{
+  display: none;
+  font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, Inter, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* Labels dos Ã­cones (escondidos no modo colapsado) */
+#ql-launcher .qlL-icon .qlL-label{
+  display: none;
+  color: #f4f4f5;
+  font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, Inter, sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity .22s ease, transform .28s cubic-bezier(.2,.9,.3,1.3);
+}
+
+/* ============================================================
+   Modo EXPANDIDO â painel PRO v2 (glass + animated border)
+   ============================================================ */
+#ql-launcher.qlL-expanded .qlL-strip{
+  align-items: stretch;
+  box-sizing: border-box;
+  width: var(--qlL-panel-width, 268px);
+  padding: 16px 12px 14px;
+  border-radius: 22px;
+  min-width: 0;
+  gap: 3px;
+  /* Expande sÃ³ na largura, mantendo a mesma Ã¢ncora vertical do menu compacto */
+  transform-origin: right bottom;
+  max-height: calc(100vh - 24px);
+  background:
+    radial-gradient(140% 70% at 50% -10%, rgba(239,68,68,0.22) 0%, rgba(239,68,68,0) 55%),
+    radial-gradient(80% 40% at 100% 100%, rgba(220,38,38,0.10) 0%, rgba(0,0,0,0) 60%),
+    linear-gradient(180deg, rgba(20,20,24,0.88), rgba(8,8,11,0.92));
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(22px) saturate(160%);
+  box-shadow:
+    0 40px 90px -28px rgba(0,0,0,0.92),
+    0 0 0 1px rgba(239,68,68,0.12),
+    0 0 80px -22px rgba(239,68,68,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.07),
+    inset 0 -1px 0 rgba(239,68,68,0.06);
+  overflow: hidden;
+}
+
+
+#ql-launcher.qlL-expanded.qlL-anchor-left .qlL-strip{
+  right: auto;
+  left: 0;
+  transform-origin: left bottom;
+}
+#ql-launcher.qlL-expanded.qlL-flip-down .qlL-strip{
+  transform-origin: right top;
+}
+#ql-launcher.qlL-expanded.qlL-anchor-left.qlL-flip-down .qlL-strip{
+  transform-origin: left top;
+}
+
+/* borda com gradiente animado */
+#ql-launcher.qlL-expanded .qlL-strip::after{
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 22px;
+  padding: 1px;
+  background: conic-gradient(from var(--qlL-angle,0deg),
+    rgba(239,68,68,0) 0%,
+    rgba(239,68,68,0.55) 25%,
+    rgba(239,68,68,0) 50%,
+    rgba(239,68,68,0.35) 75%,
+    rgba(239,68,68,0) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+          mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+  animation: qlL-borderSpin 6s linear infinite;
+  opacity: .9;
+}
+@property --qlL-angle{ syntax:"<angle>"; inherits:false; initial-value:0deg; }
+@keyframes qlL-borderSpin{
+  to{ --qlL-angle: 360deg; }
+}
+
+/* Header do painel expandido â marca + dot pulsante */
+#ql-launcher.qlL-expanded .qlL-strip::before{
+  content: "â  LOVASIRI  â";
+  display: block;
+  padding: 4px 14px 12px;
+  margin: 0 -4px 8px;
+  font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, Inter, sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.36em;
+  text-align: center;
+  background: linear-gradient(90deg, #fecaca 0%, #ef4444 50%, #fecaca 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 24px rgba(239,68,68,0.25);
+  border-bottom: 1px solid rgba(239,68,68,0.14);
+  opacity: 0;
+  animation: qlL-expIn .32s cubic-bezier(.2,.9,.3,1.3) .05s both, qlL-headShine 4s ease-in-out .4s infinite;
+  position: relative;
+  z-index: 1;
+}
+@keyframes qlL-headShine{
+  0%,100%{ background-position: 0% 50%; }
+  50%{ background-position: 100% 50%; }
+}
+
+/* Toggle no expandido: chevron limpo alinhado Ã  direita, sem caixa */
+#ql-launcher.qlL-expanded .qlL-expand-toggle{
+  order: -1;
+  align-self: flex-end;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 9px;
+  margin: 0 2px 4px 0;
+  justify-content: center;
+  color: rgba(255,255,255,0.55);
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.05);
+  box-shadow: none;
+  z-index: 2;
+  position: relative;
+}
+#ql-launcher.qlL-expanded .qlL-expand-toggle .qlL-exp-label{
+  display: none;
+}
+#ql-launcher.qlL-expanded .qlL-expand-toggle .qlL-exp-ico{
+  transform: rotate(180deg);
+  transition: transform .3s cubic-bezier(.2,.9,.3,1.3);
+}
+#ql-launcher.qlL-expanded .qlL-expand-toggle:hover{
+  color: #fca5a5;
+  background: rgba(239,68,68,0.12);
+  border-color: rgba(239,68,68,0.35);
+  box-shadow: 0 0 16px -4px rgba(239,68,68,0.5);
+}
+#ql-launcher.qlL-expanded .qlL-expand-toggle:hover .qlL-exp-ico{
+  transform: rotate(180deg) scale(1.15);
+}
+
+/* Linhas de Ã­cone â cards com shimmer no hover */
+#ql-launcher.qlL-expanded .qlL-icon{
+  position: relative;
+  width: 100%;
+  height: 44px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 13px;
+  padding: 0 14px 0 12px;
+  border-radius: 13px;
+  border: 1px solid rgba(255,255,255,0.03);
+  background: transparent;
+  color: #e4e4e7;
+  overflow: hidden;
+  animation: qlL-expIn .32s cubic-bezier(.2,.9,.3,1.3) both;
+  transition: background .22s ease, border-color .22s ease, transform .25s cubic-bezier(.2,.9,.3,1.3), color .2s ease, box-shadow .25s ease, padding-left .25s cubic-bezier(.2,.9,.3,1.3);
+  z-index: 1;
+}
+/* barra vermelha lateral animada no hover */
+#ql-launcher.qlL-expanded .qlL-icon::before{
+  content: "";
+  position: absolute;
+  left: 5px; top: 50%;
+  width: 3px; height: 0;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #f87171, #b91c1c);
+  transform: translateY(-50%);
+  transition: height .28s cubic-bezier(.2,.9,.3,1.3), opacity .2s ease;
+  opacity: 0;
+  box-shadow: 0 0 14px rgba(239,68,68,0.85);
+}
+/* sheen que passa no hover */
+#ql-launcher.qlL-expanded .qlL-icon::after{
+  content: "";
+  position: absolute;
+  top: 0; left: -60%;
+  width: 50%; height: 100%;
+  background: linear-gradient(100deg, transparent 0%, rgba(255,255,255,0.06) 50%, transparent 100%);
+  transform: skewX(-18deg);
+  transition: left .55s cubic-bezier(.2,.9,.3,1.3);
+  pointer-events: none;
+}
+#ql-launcher.qlL-expanded .qlL-icon:hover{
+  background: linear-gradient(90deg, rgba(239,68,68,0.18) 0%, rgba(239,68,68,0.04) 100%);
+  border-color: rgba(239,68,68,0.28);
+  color: #fff;
+  transform: translateX(3px);
+  padding-left: 16px;
+  box-shadow: 0 4px 20px -10px rgba(239,68,68,0.45), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+#ql-launcher.qlL-expanded .qlL-icon:hover::after{
+  left: 120%;
+}
+#ql-launcher.qlL-expanded .qlL-icon:hover::before{
+  height: 24px;
+  opacity: 1;
+}
+#ql-launcher.qlL-expanded .qlL-icon.qlL-on{
+  background: linear-gradient(90deg, rgba(34,197,94,0.16) 0%, rgba(34,197,94,0.03) 100%);
+  border-color: rgba(74,222,128,0.38);
+  color: #86efac;
+  box-shadow: inset 0 1px 0 rgba(74,222,128,0.15), 0 0 20px -10px rgba(74,222,128,0.55);
+}
+#ql-launcher.qlL-expanded .qlL-icon.qlL-on::before{
+  background: linear-gradient(180deg, #4ade80, #16a34a);
+  box-shadow: 0 0 14px rgba(74,222,128,0.85);
+  height: 24px; opacity: 1;
+}
+
+/* Ã­cone com pequeno bg circular sutil */
+#ql-launcher.qlL-expanded .qlL-icon-glyph{
+  width: 26px; height: 26px;
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.05);
+  color: rgba(255,255,255,0.75);
+  box-shadow: none;
+  transition: color .2s ease, transform .25s cubic-bezier(.2,.9,.3,1.3), background .2s ease, border-color .2s ease;
+}
+#ql-launcher.qlL-expanded .qlL-icon:hover .qlL-icon-glyph{
+  color: #fff;
+  background: rgba(239,68,68,0.18);
+  border-color: rgba(239,68,68,0.4);
+  transform: scale(1.08) rotate(-4deg);
+}
+#ql-launcher.qlL-expanded .qlL-icon.qlL-on .qlL-icon-glyph{
+  color: #4ade80;
+  background: rgba(74,222,128,0.14);
+  border-color: rgba(74,222,128,0.4);
+}
+#ql-launcher.qlL-expanded .qlL-icon-glyph svg{
+  width: 15px; height: 15px;
+  stroke-width: 2;
+}
+
+/* Label visÃ­vel no modo expandido */
+#ql-launcher.qlL-expanded .qlL-icon .qlL-label{
+  display: inline-block;
+  opacity: 1;
+  transform: translateX(0);
+  max-width: 175px;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  font-size: 13px;
+}
+
+/* chevron discreto no lado direito de cada item */
+#ql-launcher.qlL-expanded .qlL-icon .qlL-label::after{
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  width: 6px; height: 6px;
+  border-right: 1.5px solid rgba(255,255,255,0.18);
+  border-top: 1.5px solid rgba(255,255,255,0.18);
+  transform: translateY(-50%) rotate(45deg);
+  opacity: 0;
+  transition: opacity .2s ease, right .25s cubic-bezier(.2,.9,.3,1.3), border-color .2s ease;
+}
+#ql-launcher.qlL-expanded .qlL-icon:hover .qlL-label::after{
+  opacity: 1;
+  right: 10px;
+  border-color: #fca5a5;
+}
+#ql-launcher.qlL-expanded .qlL-icon.qlL-on .qlL-label::after{
+  opacity: 1;
+  border-color: #86efac;
+}
+
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(2){ animation-delay: .02s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(3){ animation-delay: .05s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(4){ animation-delay: .08s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(5){ animation-delay: .11s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(6){ animation-delay: .14s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(7){ animation-delay: .17s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(8){ animation-delay: .20s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(9){ animation-delay: .23s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(10){ animation-delay: .26s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(11){ animation-delay: .29s; }
+#ql-launcher.qlL-expanded .qlL-icon:nth-child(12){ animation-delay: .32s; }
+@keyframes qlL-expIn{
+  0%{ opacity: 0; transform: translateX(-14px) scale(.97); filter: blur(4px); }
+  100%{ opacity: 1; transform: translateX(0) scale(1); filter: blur(0); }
+}
+
+#ql-launcher .qlL-logo{
+  position: relative;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  border: 2px solid rgba(239,68,68,0.55);
+  padding: 0;
+  background: radial-gradient(circle at 30% 30%, #1a1a1d, #0a0a0b);
+  cursor: grab;
+  display: grid; place-items: center;
+  box-shadow: 0 10px 28px -8px rgba(239,68,68,0.55), inset 0 0 0 1px rgba(255,255,255,0.06);
+  transition: transform .18s ease, box-shadow .18s ease;
+  touch-action: none;
+}
+#ql-launcher .qlL-logo:hover{
+  transform: scale(1.05);
+  box-shadow: 0 14px 32px -8px rgba(239,68,68,0.75);
+}
+#ql-launcher .qlL-logo:active{ cursor: grabbing; }
+#ql-launcher .qlL-logo img{
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  pointer-events: none;
+}
+#ql-launcher .qlL-pulse{
+  position: absolute; inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(239,68,68,0.5);
+  animation: qlL-ring 2.2s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes qlL-ring{
+  0%{ transform: scale(0.9); opacity: 0.7; }
+  100%{ transform: scale(1.35); opacity: 0; }
+}
+@keyframes qlL-pulse{
+  0%,100%{ opacity: .55; }
+  50%{ opacity: .9; }
+}
+
+/* BotÃ£o de fechar adicional no painel grande ao abrir pelo launcher */
+.qlL-close-full{
+  position: absolute;
+  top: 8px; right: 8px;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  z-index: 10;
+  display: grid; place-items: center;
+}
+.qlL-close-full:hover{ background: rgba(239,68,68,0.7); border-color: rgba(239,68,68,0.9); }
+
+/* Toast */
+#qlL-toast{
+  position: fixed;
+  bottom: 24px; left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: rgba(15,15,17,0.95);
+  color: #f4f4f5;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-left: 3px solid #22c55e;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font: 600 13px/1.2 Inter, system-ui, sans-serif;
+  z-index: 2147483647;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .25s cubic-bezier(.2,.9,.3,1.2), opacity .2s ease;
+  box-shadow: 0 12px 32px -8px rgba(0,0,0,0.7);
+  max-width: 320px;
+}
+#qlL-toast.show{ opacity: 1; transform: translateX(-50%) translateY(0); }
+#qlL-toast.qlL-toast-err{ border-left-color: #ef4444; }
+
+/* ============= License Activation Modal ============= */
+#qlL-license-modal{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .22s ease;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+#qlL-license-modal.qlLm-in{opacity:1}
+#qlL-license-modal .qlLm-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#qlL-license-modal .qlLm-card{position:relative;width:min(420px,92vw);padding:34px 30px 26px;border-radius:20px;background:linear-gradient(160deg,#0a0a0a 0%,#000 100%);border:1px solid rgba(239,68,68,.28);box-shadow:0 30px 80px -20px rgba(220,38,38,.35),0 0 0 1px rgba(255,255,255,.03) inset;color:#f5f5f5;transform:translateY(14px) scale(.97);transition:transform .25s cubic-bezier(.2,.9,.3,1.2)}
+#qlL-license-modal.qlLm-in .qlLm-card{transform:translateY(0) scale(1)}
+#qlL-license-modal .qlLm-close{position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:8px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:#9aa0b4;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s}
+#qlL-license-modal .qlLm-close:hover{background:rgba(239,68,68,.18);color:#fca5a5;border-color:rgba(239,68,68,.5)}
+#qlL-license-modal .qlLm-logo{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:#000;border:1px solid rgba(239,68,68,.45);box-shadow:0 10px 30px -8px rgba(220,38,38,.55);margin-bottom:18px;overflow:hidden}
+#qlL-license-modal .qlLm-logo img{width:100%;height:100%;object-fit:cover;display:block}
+#qlL-license-modal .qlLm-title{margin:0 0 6px;font-size:22px;font-weight:700;letter-spacing:-.01em;color:#fff}
+#qlL-license-modal .qlLm-sub{margin:0 0 22px;font-size:13px;line-height:1.5;color:#a1a1aa}
+#qlL-license-modal .qlLm-label{display:block;font-size:10.5px;font-weight:700;letter-spacing:.12em;color:#a1a1aa;margin:0 0 8px}
+#qlL-license-modal .qlLm-input{width:100%;box-sizing:border-box;padding:13px 14px;border-radius:11px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:#fff;font-size:14px;font-family:"SF Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;outline:none;transition:all .15s}
+#qlL-license-modal .qlLm-input:focus{border-color:rgba(239,68,68,.6);background:rgba(239,68,68,.06);box-shadow:0 0 0 3px rgba(239,68,68,.18)}
+#qlL-license-modal .qlLm-check{display:flex;align-items:center;gap:8px;margin:14px 0 18px;font-size:12.5px;color:#d4d4d8;cursor:pointer;user-select:none}
+#qlL-license-modal .qlLm-check input{accent-color:#ef4444;width:14px;height:14px;cursor:pointer}
+#qlL-license-modal .qlLm-btn{width:100%;padding:13px;border:none;border-radius:12px;background:linear-gradient(135deg,#ef4444,#b91c1c);color:#fff;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s;box-shadow:0 8px 22px -8px rgba(220,38,38,.7)}
+#qlL-license-modal .qlLm-btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 12px 28px -10px rgba(220,38,38,.85)}
+#qlL-license-modal .qlLm-btn:disabled{opacity:.6;cursor:wait}
+#qlL-license-modal .qlLm-log{min-height:18px;margin-top:12px;font-size:12px;text-align:center}
+#qlL-license-modal .qlLm-log.qlLm-ok{color:#fca5a5}
+#qlL-license-modal .qlLm-log.qlLm-err{color:#fca5a5}
+#qlL-license-modal .qlLm-foot{margin:16px 0 0;font-size:11.5px;text-align:center;color:#a1a1aa}
+#qlL-license-modal .qlLm-foot a{color:#ef4444;text-decoration:none;font-weight:600}
+#qlL-license-modal .qlLm-foot a:hover{text-decoration:underline}
+
+
+/* Red glowing border around Lovable prompt when native chat is active */
+form#chat-input.ql-native-active-form {
+  position: relative;
+  border: 2px solid #ef4444 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 0 0 1px rgba(239,68,68,0.35), 0 0 18px rgba(239,68,68,0.55), inset 0 0 12px rgba(239,68,68,0.15) !important;
+  animation: qlNativePulse 2.4s ease-in-out infinite;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+@keyframes qlNativePulse {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(239,68,68,0.35), 0 0 14px rgba(239,68,68,0.45), inset 0 0 10px rgba(239,68,68,0.12); }
+  50%      { box-shadow: 0 0 0 1px rgba(239,68,68,0.55), 0 0 26px rgba(239,68,68,0.75), inset 0 0 14px rgba(239,68,68,0.20); }
+}
+
+/* ============================================================
+   Config popup (botÃ£o flutuante > Ã­cone de configuraÃ§Ãµes)
+   ============================================================ */
+.qlL-cfg-popup {
+  position: fixed;
+  width: 360px;
+  max-width: calc(100vw - 16px);
+  background:
+    radial-gradient(120% 60% at 0% 0%, rgba(239,68,68,0.10), transparent 60%),
+    radial-gradient(140% 80% at 100% 100%, rgba(120,20,20,0.18), transparent 60%),
+    linear-gradient(180deg, #0b0b0d 0%, #08080a 100%);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: 18px;
+  padding: 0;
+  box-shadow:
+    0 30px 80px rgba(0,0,0,0.78),
+    0 0 0 1px rgba(239,68,68,0.10),
+    0 0 60px rgba(239,68,68,0.14),
+    inset 0 1px 0 rgba(255,255,255,0.04);
+  color: #e8e8e8;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13px;
+  animation: qlCfgIn 0.34s cubic-bezier(0.18,0.89,0.32,1.28);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.qlL-cfg-popup::before {
+  content: "";
+  position: absolute; inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(140deg, rgba(239,68,68,0.55), rgba(239,68,68,0) 40%, rgba(239,68,68,0) 60%, rgba(239,68,68,0.35));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+          mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0.9;
+}
+.qlL-cfg-popup::after {
+  content: "";
+  position: absolute; top: 0; left: -60%;
+  width: 60%; height: 100%;
+  background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,0.05) 50%, transparent 70%);
+  transform: skewX(-18deg);
+  animation: qlCfgSheen 5.5s ease-in-out 0.6s infinite;
+  pointer-events: none;
+}
+@keyframes qlCfgSheen {
+  0%   { left: -60%; }
+  55%  { left: 120%; }
+  100% { left: 120%; }
+}
+@keyframes qlCfgIn {
+  from { opacity: 0; transform: translateY(6px) translateX(6px) scale(0.96); filter: blur(4px); }
+  to   { opacity: 1; transform: translateY(0) translateX(0) scale(1); filter: blur(0); }
+}
+
+.qlL-cfg-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 18px;
+  background: linear-gradient(180deg, rgba(239,68,68,0.10), rgba(239,68,68,0.02));
+  border-bottom: 1px solid rgba(239,68,68,0.18);
+  position: relative;
+}
+.qlL-cfg-head::after {
+  content: ""; position: absolute; left: 18px; right: 18px; bottom: -1px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(239,68,68,0.55), transparent);
+}
+.qlL-cfg-title {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 13.5px;
+  letter-spacing: 0.06em;
+  color: #fff;
+  text-transform: uppercase;
+}
+.qlL-cfg-title svg { width: 18px; height: 18px; color: #ef4444; filter: drop-shadow(0 0 10px rgba(239,68,68,0.55)); animation: qlCfgSpin 14s linear infinite; }
+@keyframes qlCfgSpin { to { transform: rotate(360deg); } }
+.qlL-cfg-close {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.55); border-radius: 8px;
+  width: 28px; height: 28px; cursor: pointer;
+  font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+  transition: all 0.2s ease;
+}
+.qlL-cfg-close:hover { background: rgba(239,68,68,0.22); border-color: rgba(239,68,68,0.45); color: #fff; transform: rotate(90deg); }
+
+.qlL-cfg-body { padding: 16px; display: flex; flex-direction: column; gap: 12px; position: relative; z-index: 1; }
+
+.qlL-cfg-user {
+  display: flex; align-items: center; gap: 12px;
+  padding: 13px 14px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 4px 14px rgba(0,0,0,0.35);
+  position: relative; overflow: hidden;
+}
+.qlL-cfg-avatar-wrap {
+  position: relative; width: 44px; height: 44px; flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.qlL-cfg-avatar-ring {
+  position: absolute; inset: -2px; border-radius: 14px;
+  background: conic-gradient(from 0deg, #ef4444, #b91c1c, #7f1d1d, #ef4444);
+  animation: qlCfgSpin 6s linear infinite;
+  opacity: 0.85;
+}
+.qlL-cfg-avatar {
+  position: relative;
+  width: 40px; height: 40px; border-radius: 12px;
+  background: linear-gradient(135deg, #ef4444, #7f1d1d);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 16px; font-weight: 900; color: #fff;
+  box-shadow: 0 10px 22px rgba(239,68,68,0.30), inset 0 1px 0 rgba(255,255,255,0.25);
+  letter-spacing: 0.02em;
+}
+.qlL-cfg-user-meta { flex: 1; min-width: 0; }
+.qlL-cfg-user-name { font-weight: 800; font-size: 13px; color: #fff; letter-spacing: 0.04em; text-transform: uppercase; }
+.qlL-cfg-user-plan { font-size: 10.5px; color: rgba(255,255,255,0.55); margin-top: 3px; letter-spacing: 0.02em; }
+.qlL-cfg-badge {
+  font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 800;
+  padding: 4px 9px; border-radius: 7px; letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(239,68,68,0.15);
+}
+.qlL-cfg-badge-pro   { background: linear-gradient(135deg, rgba(239,68,68,0.18), rgba(239,68,68,0.06)); color: #fca5a5; border: 1px solid rgba(239,68,68,0.35); }
+.qlL-cfg-badge-trial { background: linear-gradient(135deg, rgba(245,158,11,0.18), rgba(245,158,11,0.06)); color: #fcd34d; border: 1px solid rgba(245,158,11,0.35); }
+
+.qlL-cfg-section {
+  background: linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 14px;
+  padding: 13px 14px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+}
+.qlL-cfg-sub {
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em;
+  color: rgba(255,255,255,0.45); margin-bottom: 10px; font-weight: 800;
+  display: flex; align-items: center; gap: 8px;
+}
+.qlL-cfg-sub::before {
+  content: ""; width: 4px; height: 4px; border-radius: 999px;
+  background: #ef4444; box-shadow: 0 0 8px rgba(239,68,68,0.7);
+  animation: qlCfgPulse 1.8s ease-in-out infinite;
+}
+@keyframes qlCfgPulse {
+  0%,100% { opacity: 0.5; transform: scale(0.9); }
+  50%     { opacity: 1;   transform: scale(1.3); }
+}
+.qlL-cfg-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 6px 0; border-bottom: 1px dashed rgba(255,255,255,0.06);
+  font-size: 12.5px;
+}
+.qlL-cfg-row:last-child { border-bottom: 0; }
+.qlL-cfg-row span { color: rgba(255,255,255,0.50); letter-spacing: 0.02em; }
+.qlL-cfg-row b { color: #fff; font-weight: 700; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; }
+
+.qlL-cfg-bar-wrap { margin-top: 6px; }
+.qlL-cfg-bar {
+  height: 8px; background: #050505;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 999px; overflow: hidden; position: relative;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,0.8);
+}
+.qlL-cfg-bar-fill {
+  height: 100%; border-radius: 999px; position: relative; overflow: hidden;
+  transition: width 0.6s cubic-bezier(0.22,1,0.36,1);
+  box-shadow: 0 0 14px rgba(239,68,68,0.60), 0 0 30px rgba(239,68,68,0.25);
+}
+.qlL-cfg-bar-fill::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
+  transform: translateX(-100%);
+  animation: qlCfgBarShimmer 2.4s ease-in-out infinite;
+}
+@keyframes qlCfgBarShimmer {
+  to { transform: translateX(100%); }
+}
+.qlL-cfg-bar-label {
+  text-align: right; font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px; font-weight: 700;
+  margin-top: 8px; letter-spacing: 0.04em;
+}
+
+/* Method selection cards */
+.qlL-cfg-methods { display: flex; flex-direction: column; gap: 8px; }
+.qlL-cfg-method {
+  position: relative; display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px; cursor: pointer;
+  background: linear-gradient(135deg, rgba(255,255,255,0.025), rgba(255,255,255,0.005));
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+.qlL-cfg-method input { position: absolute; opacity: 0; pointer-events: none; }
+.qlL-cfg-method::before {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(120% 60% at 0% 50%, rgba(239,68,68,0.14), transparent 55%);
+  opacity: 0; transition: opacity 0.25s ease; pointer-events: none;
+}
+.qlL-cfg-method:hover {
+  transform: translateY(-1px);
+  border-color: rgba(239,68,68,0.35);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4), 0 0 0 1px rgba(239,68,68,0.10);
+}
+.qlL-cfg-method:hover::before { opacity: 1; }
+.qlL-cfg-method.is-checked {
+  border-color: rgba(239,68,68,0.55);
+  background: linear-gradient(135deg, rgba(239,68,68,0.16), rgba(239,68,68,0.04));
+  box-shadow: 0 10px 26px rgba(239,68,68,0.18), inset 0 0 0 1px rgba(239,68,68,0.25);
+}
+.qlL-cfg-method.is-checked::before { opacity: 1; }
+.qlL-cfg-method-num {
+  flex-shrink: 0;
+  width: 34px; height: 34px; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: 'JetBrains Mono', monospace; font-weight: 800; font-size: 12px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.10);
+  color: rgba(255,255,255,0.65);
+  letter-spacing: 0.02em;
+  transition: all 0.25s ease;
+}
+.qlL-cfg-method.is-checked .qlL-cfg-method-num {
+  background: linear-gradient(135deg, #ef4444, #991b1b);
+  border-color: rgba(239,68,68,0.6);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(239,68,68,0.35), inset 0 1px 0 rgba(255,255,255,0.25);
+}
+.qlL-cfg-method-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.qlL-cfg-method-info b {
+  font-size: 12.5px; font-weight: 800; color: #fff; letter-spacing: 0.06em;
+}
+.qlL-cfg-method-info span {
+  font-size: 11px; color: rgba(255,255,255,0.55); letter-spacing: 0.02em;
+}
+.qlL-cfg-method-check {
+  width: 22px; height: 22px; border-radius: 999px; flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1.5px solid rgba(255,255,255,0.18);
+  color: transparent;
+  transition: all 0.25s cubic-bezier(0.18,0.89,0.32,1.28);
+  transform: scale(0.85);
+}
+.qlL-cfg-method-check svg { width: 12px; height: 12px; }
+.qlL-cfg-method.is-checked .qlL-cfg-method-check {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  border-color: rgba(239,68,68,0.7);
+  color: #fff;
+  transform: scale(1);
+  box-shadow: 0 0 12px rgba(239,68,68,0.55);
+}
+
+.qlL-cfg-foot {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 11px 18px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.2), rgba(239,68,68,0.05));
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 11px; color: rgba(255,255,255,0.40);
+  letter-spacing: 0.04em;
+}
+.qlL-cfg-foot b { color: #fca5a5; font-weight: 800; font-family: 'JetBrains Mono', monospace; letter-spacing: 0.06em; }
+
+/* ============ Auto texts â Dashboard profissional ============ */
+.qlL-cfg-tpl-summary { margin-bottom: 10px; }
+.qlL-cfg-tpl-empty {
+  text-align: center; padding: 14px 10px; font-size: 11.5px;
+  color: rgba(255,255,255,0.42); font-style: italic;
+  border: 1px dashed rgba(255,255,255,0.10); border-radius: 12px;
+  background: rgba(255,255,255,0.025);
+}
+.qlL-cfg-tpl-active-card {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px; border-radius: 14px;
+  border: 1px solid rgba(239,68,68,0.38);
+  background: linear-gradient(135deg, rgba(239,68,68,0.16), rgba(255,255,255,0.025));
+  box-shadow: 0 12px 28px rgba(239,68,68,0.14), inset 0 1px 0 rgba(255,255,255,0.06);
+}
+.qlL-cfg-tpl-active-main { min-width: 0; }
+.qlL-cfg-tpl-active-name { font-size: 13px; font-weight: 900; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qlL-cfg-tpl-active-cat { margin-top: 3px; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: rgba(252,165,165,.88); }
+.qlL-cfg-tpl-active-status {
+  flex: 0 0 auto; padding: 5px 9px; border-radius: 999px;
+  background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.35);
+  color: #86efac; font-size: 10px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase;
+}
+.qlL-cfg-tpl-manage {
+  width: 100%; padding: 11px 12px; border-radius: 13px;
+  border: 1px solid rgba(239,68,68,0.42);
+  background: linear-gradient(135deg, rgba(239,68,68,0.13), rgba(239,68,68,0.035));
+  color: #fecaca; font-weight: 900; letter-spacing: 0.12em; font-size: 11px;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease, background .22s ease;
+}
+.qlL-cfg-tpl-manage svg { width: 14px; height: 14px; }
+.qlL-cfg-tpl-manage:hover {
+  transform: translateY(-1px); color: #fff; border-color: rgba(239,68,68,.75);
+  background: linear-gradient(135deg, rgba(239,68,68,.24), rgba(239,68,68,.07));
+  box-shadow: 0 12px 30px rgba(239,68,68,.24);
+}
+
+.qlTplDash-back {
+  position: fixed; inset: 0; z-index: 2147483647;
+  display: flex; align-items: center; justify-content: center;
+  padding: 18px; background: rgba(2,2,6,.78);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  opacity: 0; transition: opacity .22s ease;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; color: #fff;
+}
+.qlTplDash-back.is-open { opacity: 1; }
+.qlTplDash {
+  position: relative; width: min(1120px, calc(100vw - 28px)); height: min(820px, calc(100vh - 28px));
+  display: flex; flex-direction: column; overflow: hidden; border-radius: 24px;
+  background: linear-gradient(160deg, #111114 0%, #08080b 52%, #050506 100%);
+  border: 1px solid rgba(239,68,68,.28);
+  box-shadow: 0 44px 110px rgba(0,0,0,.82), 0 0 80px rgba(239,68,68,.18), inset 0 1px 0 rgba(255,255,255,.06);
+  transform: translateY(18px) scale(.97); opacity: 0;
+  transition: transform .32s cubic-bezier(.22,1,.36,1), opacity .25s ease;
+}
+.qlTplDash-back.is-open .qlTplDash { transform: translateY(0) scale(1); opacity: 1; }
+.qlTplDash-glow {
+  position: absolute; inset: -1px; pointer-events: none;
+  background:
+    radial-gradient(620px 260px at 14% 0%, rgba(239,68,68,.28), transparent 62%),
+    radial-gradient(560px 250px at 95% 20%, rgba(248,113,113,.12), transparent 60%),
+    linear-gradient(115deg, transparent 0%, rgba(255,255,255,.035) 45%, transparent 70%);
+}
+.qlTplDash-head, .qlTplDash-stats, .qlTplDash-filters, .qlTplDash-main { position: relative; z-index: 1; }
+.qlTplDash-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 20px 22px; border-bottom: 1px solid rgba(255,255,255,.07);
+  background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.008));
+}
+.qlTplDash-titlebox { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.qlTplDash-icon {
+  width: 50px; height: 50px; border-radius: 16px; display: grid; place-items: center;
+  background: linear-gradient(135deg, #ef4444, #7f1d1d);
+  box-shadow: 0 18px 34px rgba(239,68,68,.32); font-size: 23px;
+}
+.qlTplDash-titlebox h2 { margin: 0; font-size: 20px; font-weight: 950; letter-spacing: .01em; }
+.qlTplDash-titlebox p { margin: 5px 0 0; color: rgba(255,255,255,.55); font-size: 12px; line-height: 1.35; }
+.qlTplDash-actionsTop { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+.qlTplDash-action, .qlTplDash-close, .qlTplDash-formHead button, .qlTplDash-rowActions button, .qlTplDash-save, .qlTplDash-catForm button {
+  border: 1px solid rgba(255,255,255,.10); background: rgba(255,255,255,.045); color: rgba(255,255,255,.78);
+  border-radius: 12px; cursor: pointer; font: inherit; transition: all .2s ease;
+}
+.qlTplDash-action { padding: 10px 14px; font-size: 12px; font-weight: 900; }
+.qlTplDash-action.primary, .qlTplDash-save, .qlTplDash-catForm button:not(.ghost) { background: linear-gradient(135deg, #ef4444, #991b1b); border-color: rgba(239,68,68,.65); color: #fff; box-shadow: 0 12px 24px rgba(239,68,68,.25); }
+.qlTplDash-action:hover, .qlTplDash-close:hover, .qlTplDash-formHead button:hover, .qlTplDash-rowActions button:hover, .qlTplDash-catForm button:hover { transform: translateY(-1px); color: #fff; border-color: rgba(239,68,68,.48); background: rgba(239,68,68,.15); }
+.qlTplDash-close { width: 38px; height: 38px; font-size: 16px; }
+.qlTplDash-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 22px 0; }
+.qlTplDash-stat {
+  padding: 14px 16px; border-radius: 16px; border: 1px solid rgba(255,255,255,.08);
+  background: linear-gradient(145deg, rgba(255,255,255,.05), rgba(255,255,255,.014));
+}
+.qlTplDash-stat span { display: block; color: rgba(255,255,255,.48); font-size: 10px; text-transform: uppercase; letter-spacing: .15em; font-weight: 900; }
+.qlTplDash-stat b { display: block; margin-top: 5px; font-size: 24px; color: #fff; }
+.qlTplDash-filters {
+  display: grid; grid-template-columns: 1.6fr .8fr .6fr; gap: 12px; padding: 16px 22px;
+}
+.qlTplDash-catForm {
+  position: relative; z-index: 1; margin: 0 22px 16px; padding: 14px;
+  grid-template-columns: 1fr minmax(220px, .9fr) auto auto; gap: 10px; align-items: center;
+  border-radius: 16px; border: 1px solid rgba(239,68,68,.24);
+  background: linear-gradient(145deg, rgba(239,68,68,.10), rgba(255,255,255,.022));
+  animation: qlTplDashDrop .22s ease;
+}
+.qlTplDash-catForm.shake { animation: qlTplDashShake .38s ease; }
+.qlTplDash-catForm b { display: block; font-size: 13px; font-weight: 950; }
+.qlTplDash-catForm p { margin: 3px 0 0; color: rgba(255,255,255,.48); font-size: 11px; }
+.qlTplDash-catForm input { min-width: 0; }
+.qlTplDash-catForm button { padding: 10px 12px; font-size: 11px; font-weight: 900; white-space: nowrap; }
+.qlTplDash-catForm button.ghost { background: rgba(255,255,255,.045); box-shadow: none; }
+.qlTplDash-filters label, .qlTplDash-formGrid label {
+  display: flex; flex-direction: column; gap: 7px; min-width: 0;
+}
+.qlTplDash-filters span, .qlTplDash-formGrid label > span {
+  color: rgba(255,255,255,.46); font-size: 10px; text-transform: uppercase; letter-spacing: .13em; font-weight: 900;
+}
+.qlTplDash input, .qlTplDash select, .qlTplDash textarea {
+  width: 100%; box-sizing: border-box; border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.09); background: rgba(0,0,0,.42); color: #fff;
+  padding: 11px 12px; outline: none; font: inherit; font-size: 13px; transition: all .2s ease;
+}
+.qlTplDash textarea { min-height: 120px; resize: vertical; line-height: 1.5; }
+.qlTplDash input:focus, .qlTplDash select:focus, .qlTplDash textarea:focus { border-color: rgba(239,68,68,.62); box-shadow: 0 0 0 3px rgba(239,68,68,.14); background: rgba(0,0,0,.62); }
+.qlTplDash-main { flex: 1; min-height: 0; display: grid; grid-template-columns: 240px 1fr; gap: 16px; padding: 0 22px 22px; }
+.qlTplDash-side, .qlTplDash-content {
+  min-height: 0; border: 1px solid rgba(255,255,255,.08); border-radius: 18px;
+  background: rgba(255,255,255,.026); overflow: hidden;
+}
+.qlTplDash-side { padding: 14px; }
+.qlTplDash-sideTitle, .qlTplDash-listHead { color: rgba(255,255,255,.72); font-size: 12px; font-weight: 950; letter-spacing: .06em; text-transform: uppercase; }
+.qlTplDash-cats { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; overflow-y: auto; max-height: calc(100% - 34px); }
+.qlTplDash-catChip {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 11px; border-radius: 12px;
+  background: rgba(0,0,0,.22); border: 1px solid rgba(255,255,255,.07); color: rgba(255,255,255,.76); font-size: 12px; font-weight: 750;
+}
+.qlTplDash-catChip b { color: #fca5a5; }
+.qlTplDash-content { display: flex; flex-direction: column; }
+.qlTplDash-form {
+  margin: 14px; padding: 14px; border-radius: 16px; border: 1px solid rgba(239,68,68,.25);
+  background: linear-gradient(145deg, rgba(239,68,68,.11), rgba(255,255,255,.025));
+  animation: qlTplDashDrop .22s ease;
+}
+@keyframes qlTplDashDrop { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+.qlTplDash-form.shake { animation: qlTplDashShake .38s ease; }
+@keyframes qlTplDashShake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 50%{transform:translateX(6px)} 75%{transform:translateX(-3px)} }
+.qlTplDash-formHead, .qlTplDash-formFoot, .qlTplDash-listHead { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.qlTplDash-formHead { margin-bottom: 12px; }
+.qlTplDash-formHead b { font-size: 14px; }
+.qlTplDash-formHead button { padding: 7px 10px; font-size: 11px; font-weight: 850; }
+.qlTplDash-formGrid { display: grid; grid-template-columns: 1fr 220px; gap: 12px; }
+.qlTplDash-textarea { grid-column: 1 / -1; }
+.qlTplDash-switch { flex-direction: row !important; align-items: center; gap: 10px !important; }
+.qlTplDash-switch input { display: none; }
+.qlTplDash-switch span { position: relative; width: 42px; height: 23px; border-radius: 999px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.15); transition: .22s; }
+.qlTplDash-switch span::after { content: ""; position: absolute; width: 17px; height: 17px; left: 2px; top: 2px; border-radius: 999px; background: #fff; transition: .22s cubic-bezier(.22,1,.36,1); }
+.qlTplDash-switch input:checked + span { background: linear-gradient(135deg, #ef4444, #991b1b); border-color: rgba(239,68,68,.75); box-shadow: 0 0 16px rgba(239,68,68,.42); }
+.qlTplDash-switch input:checked + span::after { transform: translateX(19px); }
+.qlTplDash-switch b { color: rgba(255,255,255,.75); font-size: 12px; }
+.qlTplDash-formFoot { justify-content: flex-end; margin-top: 12px; }
+.qlTplDash-save { padding: 10px 20px; font-size: 12px; font-weight: 950; }
+.qlTplDash-save:hover { transform: translateY(-1px); box-shadow: 0 16px 30px rgba(239,68,68,.36); }
+.qlTplDash-listHead { padding: 14px 16px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.qlTplDash-listHead span { color: rgba(255,255,255,.45); font-size: 11px; }
+.qlTplDash-list { flex: 1; min-height: 0; overflow-y: auto; padding: 14px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; align-content: start; }
+.qlTplDash-list::-webkit-scrollbar, .qlTplDash-cats::-webkit-scrollbar { width: 7px; }
+.qlTplDash-list::-webkit-scrollbar-thumb, .qlTplDash-cats::-webkit-scrollbar-thumb { background: rgba(239,68,68,.34); border-radius: 999px; }
+.qlTplDash-item {
+  position: relative; border-radius: 16px; border: 1px solid rgba(255,255,255,.08);
+  background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  padding: 14px; overflow: hidden; transition: all .22s ease;
+}
+.qlTplDash-item::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, transparent, #ef4444, transparent); opacity: 0; transition: opacity .22s ease; }
+.qlTplDash-item.is-active { border-color: rgba(239,68,68,.48); box-shadow: 0 14px 34px rgba(239,68,68,.15); background: linear-gradient(145deg, rgba(239,68,68,.13), rgba(255,255,255,.018)); }
+.qlTplDash-item.is-active::before { opacity: 1; }
+.qlTplDash-item:hover { transform: translateY(-2px); border-color: rgba(239,68,68,.35); }
+.qlTplDash-itemTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.qlTplDash-item h3 { margin: 0; font-size: 14px; font-weight: 950; color: #fff; line-height: 1.25; }
+.qlTplDash-item p { margin: 4px 0 0; color: #fca5a5; font-size: 10px; text-transform: uppercase; letter-spacing: .13em; font-weight: 900; }
+.qlTplDash-status { flex: 0 0 auto; padding: 5px 8px; border-radius: 999px; font-size: 10px; font-weight: 950; text-transform: uppercase; letter-spacing: .08em; }
+.qlTplDash-status.on { background: rgba(34,197,94,.13); border: 1px solid rgba(34,197,94,.35); color: #86efac; }
+.qlTplDash-status.off { background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.10); color: rgba(255,255,255,.52); }
+.qlTplDash-preview { margin-top: 10px; color: rgba(255,255,255,.65); font-size: 12px; line-height: 1.45; min-height: 50px; max-height: 70px; overflow: hidden; }
+.qlTplDash-meta { margin-top: 10px; color: rgba(255,255,255,.38); font-size: 10.5px; }
+.qlTplDash-rowActions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-top: 12px; }
+.qlTplDash-rowActions button { padding: 7px 9px; font-size: 11px; font-weight: 850; }
+.qlTplDash-rowActions button.danger:hover { background: rgba(239,68,68,.22); color: #fecaca; }
+.qlTplDash-empty { grid-column: 1 / -1; display: grid; place-items: center; min-height: 180px; color: rgba(255,255,255,.42); border: 1px dashed rgba(255,255,255,.10); border-radius: 16px; font-size: 13px; }
+
+@media (max-width: 1024px), (pointer: coarse) {
+  .qlTplDash-back {
+    align-items: flex-start !important; justify-content: center !important;
+    padding: max(10px, env(safe-area-inset-top)) 10px max(30px, env(safe-area-inset-bottom)) !important;
+    overflow-y: auto !important; overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch !important; overscroll-behavior: contain !important; touch-action: pan-y !important;
+  }
+  .qlTplDash {
+    width: calc(100vw - 20px) !important; height: auto !important; min-height: 0 !important; max-height: none !important;
+    overflow: visible !important; border-radius: 18px !important; transform: none !important; touch-action: pan-y !important;
+  }
+  .qlTplDash-back.is-open .qlTplDash { transform: none !important; }
+  .qlTplDash-head { align-items: flex-start; flex-direction: column; gap: 12px; padding: 16px 14px; }
+  .qlTplDash-actionsTop { justify-content: flex-start; width: 100%; }
+  .qlTplDash-action { flex: 1 1 150px; }
+  .qlTplDash-close { position: absolute; top: 12px; right: 12px; }
+  .qlTplDash-stats, .qlTplDash-filters { grid-template-columns: 1fr; padding-left: 14px; padding-right: 14px; }
+  .qlTplDash-catForm { grid-template-columns: 1fr; margin-left: 14px; margin-right: 14px; }
+  .qlTplDash-main { display: block !important; min-height: 0 !important; overflow: visible !important; padding: 0 14px 18px !important; }
+  .qlTplDash-side, .qlTplDash-content { min-height: 0 !important; max-height: none !important; overflow: visible !important; margin-bottom: 12px; }
+  .qlTplDash-cats, .qlTplDash-list { max-height: none !important; overflow: visible !important; -webkit-overflow-scrolling: touch !important; }
+  .qlTplDash-list { grid-template-columns: 1fr; }
+  .qlTplDash-formGrid { grid-template-columns: 1fr; }
+}
+
+[747] .ql-aa-confirm-overlay
+[748] ./NodeBufferReader
+[749] ql-attach-btn
+[750] _stream
+[751] queue
+[752] _blank
+[753] writeText
+[754] base64
+[755] immediate
+[756] &amp;
+[757] root
+[758] input[name="qlSendMethod"][value="
+[759] setPointerCapture
+[760] Baixando...
+[761] ql_branding_logo_size
+[762] qlLm-log qlLm-err
+[763] @media(max-width:640px){.qlMc2-body{grid-template-columns:1fr}}
+[764] Worker 
+[765] optimized_prompt
+[766] #qlMc2-import
+[767] useUTF8
+[768] data-id
+[769] ql_enter_panel_dismissed
+[770] getSelection
+[771] article,li,[role="listitem"],[data-message-id],[data-testid*="message"],[class*="message"],[class*="bubble"],p,div
+[772] signed_url
+[773] <img src="
+[774] .qlL-cfg-bar-fill
+[775] <input type="tel" id="ql-pay-phone" placeholder="84/85/86/87XXXXXXX" maxlength="9" spellcheck="false">
+[776] sub
+[777] <p>
+[778] lovableSkillsFound
+[779] distdyn
+[780] Cannot find module '
+[781] native
+[782] ql_browser_session_id
+[783] l_buf
+[784] #ql-launcher
+[785] extra
+[786] <div id="ql-header">
+[787] position:fixed;z-index:2147483647;width:340px;max-height:440px;
+[788] dir
+[789] Z_BUF_ERROR
+[790] ql-pay-phone
+[791] <button id="ql-optimize-btn" class="ql-tool-btn" title="Optimize with AI">
+[792] ql-brand-logo-wrap
+[793] ./nodejsUtils
+[794] border:2px dashed rgba(239,68,68,0.85)
+[795] m left
+[796] releasePointerCapture
+[797] 491157vpUAKJ
+[798] ql-recording
+[799] lovable_workspace_skills
+[800] ql-body
+[801] data-ql-native-chat-active
+[802] 
+    .qlL-cfg-popup{position:fixed!important;width:348px!important;max-width:calc(100vw - 16px)!important;background:#0a0a0a!important;border:1px solid rgba(239,68,68,.42)!important;border-radius:16px!important;padding:0!important;box-shadow:0 26px 70px rgba(0,0,0,.72),0 0 0 1px rgba(239,68,68,.14),0 0 42px rgba(239,68,68,.14)!important;color:#e8e8e8!important;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;font-size:13px!important;animation:qlCfgIn .24s cubic-bezier(.18,.89,.32,1.28)!important;overflow:hidden!important;backdrop-filter:none!important;-webkit-font-smoothing:antialiased!important;}
+    @keyframes qlCfgIn{from{opacity:0;transform:translateX(10px) scale(.96)}to{opacity:1;transform:translateX(0) scale(1)}}
+    .qlL-cfg-head{display:flex!important;align-items:center!important;justify-content:space-between!important;padding:15px 16px!important;background:#150707!important;border-bottom:1px solid rgba(239,68,68,.22)!important;}
+    .qlL-cfg-title{display:flex!important;align-items:center!important;gap:9px!important;color:#fff!important;font-size:13px!important;font-weight:800!important;letter-spacing:.04em!important;}
+    .qlL-cfg-title svg{width:17px!important;height:17px!important;color:#ef4444!important;filter:drop-shadow(0 0 8px rgba(239,68,68,.35))!important;}
+    .qlL-cfg-close{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:28px!important;height:28px!important;border-radius:8px!important;border:1px solid rgba(255,255,255,.08)!important;background:rgba(255,255,255,.05)!important;color:rgba(255,255,255,.6)!important;cursor:pointer!important;font-size:13px!important;transition:all .18s ease!important;}
+    .qlL-cfg-close:hover{background:rgba(239,68,68,.2)!important;border-color:rgba(239,68,68,.45)!important;color:#fff!important;}
+    .qlL-cfg-body{display:flex!important;flex-direction:column!important;gap:12px!important;padding:14px 16px!important;background:#0a0a0a!important;}
+    .qlL-cfg-user,.qlL-cfg-section{background:#111113!important;border:1px solid rgba(255,255,255,.07)!important;border-radius:12px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)!important;}
+    .qlL-cfg-user{display:flex!important;align-items:center!important;gap:10px!important;padding:11px 12px!important;}
+    .qlL-cfg-avatar{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:36px!important;height:36px!important;border-radius:11px!important;background:linear-gradient(135deg,#ef4444 0%,#991b1b 100%)!important;color:#fff!important;font-size:14px!important;font-weight:900!important;box-shadow:0 10px 22px rgba(239,68,68,.24)!important;flex-shrink:0!important;}
+    .qlL-cfg-user-meta{flex:1!important;min-width:0!important;}.qlL-cfg-user-name{color:#fff!important;font-size:12px!important;font-weight:750!important;letter-spacing:.02em!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;}.qlL-cfg-user-plan{margin-top:2px!important;color:rgba(255,255,255,.48)!important;font-size:10px!important;}
+    .qlL-cfg-badge{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace!important;font-size:9px!important;font-weight:900!important;letter-spacing:.08em!important;text-transform:uppercase!important;border-radius:6px!important;padding:3px 8px!important;}.qlL-cfg-badge-pro{background:rgba(239,68,68,.13)!important;color:#ff6b6b!important;border:1px solid rgba(239,68,68,.32)!important;}.qlL-cfg-badge-trial{background:rgba(245,158,11,.12)!important;color:#f59e0b!important;border:1px solid rgba(245,158,11,.28)!important;}
+    .qlL-cfg-section{padding:11px 12px!important;}.qlL-cfg-sub{margin:0 0 8px!important;color:rgba(255,255,255,.42)!important;font-size:10px!important;font-weight:800!important;letter-spacing:.1em!important;text-transform:uppercase!important;}.qlL-cfg-row{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:6px 0!important;border-bottom:1px solid rgba(255,255,255,.05)!important;font-size:12px!important;}.qlL-cfg-row:last-child{border-bottom:0!important;}.qlL-cfg-row span{color:rgba(255,255,255,.48)!important;}.qlL-cfg-row b{color:#e8e8e8!important;font-weight:650!important;text-align:right!important;}
+    .qlL-cfg-bar-wrap{margin-top:7px!important;}.qlL-cfg-bar{height:7px!important;background:#050505!important;border:1px solid rgba(255,255,255,.06)!important;border-radius:999px!important;overflow:hidden!important;box-shadow:inset 0 1px 4px rgba(0,0,0,.7)!important;}.qlL-cfg-bar-fill{height:100%!important;border-radius:999px!important;transition:width .6s cubic-bezier(.22,1,.36,1)!important;box-shadow:0 0 12px rgba(239,68,68,.55),0 0 26px rgba(239,68,68,.22)!important;}.qlL-cfg-bar-label{text-align:right!important;font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace!important;font-size:10px!important;font-weight:800!important;letter-spacing:.02em!important;margin-top:7px!important;}
+    .qlL-cfg-foot{display:flex!important;align-items:center!important;justify-content:space-between!important;padding:10px 16px!important;background:#0d0d0d!important;border-top:1px solid rgba(255,255,255,.06)!important;color:rgba(255,255,255,.36)!important;font-size:11px!important;}.qlL-cfg-foot b{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace!important;color:rgba(255,255,255,.68)!important;font-weight:800!important;}
+  
+[803] admin
+[804] filterStatus
+[805] readable-stream
+[806] https://pszychsrfssqozxpwbdr.supabase.co
+[807] import
+[808] <button type="button" class="ql-aa-btn ql-aa-btn-cancel" id="ql-aa-cancel">No, cancel</button>
+[809] <div class="qlTplDash-icon">âï¸</div>
+[810] have
+[811] image/svg+xml
+[812] #chatinput-send-message-button, button[type="submit"], button[aria-label*="Send" i], button[aria-label*="Send" i], button[title*="Send" i], button[title*="Send" i]
+[813] <span style="flex:1;min-width:200px">
+[814] Shield DISABLED
+[815] from
+[816] success
+[817] ql-log-info
+[818] lencode
+[819] ql-native-active-form
+[820] qlfb-
+[821] Auto-Approve
+[822] binstring2buf
+[823] download_url
+[824] application/x-7z-compressed
+[825] <div class="ql-aa-title-row"><span class="ql-aa-title">Auto-Approve</span><span class="ql-aa-pill" id="ql-aa-pill">OFF</span></div>
+[826] next
+[827] <div class="ql-spinner"></div> ã½ï¸ Sent by Powerkits
+[828] ql-tab-content
+[829] [AutoApprove] â Allow clicked on the Navigating to notice
+[830] <div class="ql-pkg-price">
+[831] strstart
+[832] protocol
+[833] diskNumberStart
+[834] __qlLovasiriLiteSendMode
+[835] â³ Processando...
+[836] <button class="qlLm-btn" id="qlLm-activate" type="button">Activate License</button>
+[837] [data-role="filterCat"]
+[838] ./utils
+[839] incorrect length check
+[840] ./reader/readerFor
+[841] has
+[842] _tr_tally
+[843] DEFLATE
+[844] <div id="ql-body">
+[845] removeAllRanges
+[846] ql-notif-panel
+[847] centralDirSize
+[848] #qlLm-input
+[849] <div id="ql-packages-list" class="ql-packages-list">
+[850] offsetHeight
+[851] ð¦ Creating ZIP with 
+[852] lastIndexOfSignature
+[853] zipCommentLength
+[854] â³ Enviando...
+[855] data_type
+[856] touchstart
+[857] last_lit
+[858] reader
+[859] scale(1) translateX(0)
+[860] .ql-notif-badge
+[861]     
+[862] getMinutes
+[863] ã½ï¸ Sent by Powerkits 2
+[864] Invalid license
+[865] [LovaSiri][DEV][intercept] âï¸ chat POST sequestrado
+[866] fix_error
+[867] ../utils
+[868] ./zipEntries
+[869] <div class="qlL-cfg-bar"><div class="qlL-cfg-bar-fill" style="width:100%;background:linear-gradient(90deg,#ef4444,#991b1b)"></div></div>
+[870] match_start
+[871] .qlMc2-optTag{display:inline-block;margin-top:12px;padding:4px 10px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(239,68,68,.14);color:#fca5a5;border:1px solid rgba(239,68,68,.32)}
+[872] ./inftrees
+[873] lovasiriSpeechStop
+[874] " data-pkg-name="
+[875] <div class="ql-onb-actions">
+[876] setAttribute
+[877] <p id="ql-new-key" style="font-family:monospace;font-size:13px;color:var(--ql-accent);font-weight:600;word-break:break-all">
+[878] device_conflict
+[879] Sem resposta
+[880] SEO Review
+[881] message
+[882] ql-resize-handle
+[883] Accessibility
+[884] asText
+[885] transformTo
+[886] alloc
+[887] call
+[888] dragleave
+[889] aria-disabled
+[890] innerHeight
+[891] qlCountdownInterval
+[892]  item
+[893] <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+[894] depth
+[895] width
+[896] data_length
+[897] image.png
+[898] main,[role="main"],[data-testid*="chat"],[class*="chat"],[class*="conversation"],[class*="thread"],[data-message-id],[data-testid*="message"]
+[899] <div class="qlLm-card" role="dialog" aria-modal="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(360px,calc(100vw - 32px));box-sizing:border-box;background:linear-gradient(160deg,#0a0a0a,#050505);border:1px solid rgba(239,68,68,.45);border-radius:18px;padding:28px 22px;text-align:center;color:#fff;box-shadow:0 24px 80px rgba(239,68,68,.35)">
+[900] formTitle
+[901] getURL
+[902] lie
+[903] arraySet
+[904] decodeFileName
+[905] .bmp
+[906] Signed URL not returned
+[907] <textarea id="ql-msg" rows="3" placeholder="Type your command..." spellcheck="false"></textarea>
+[908] ql-history-badge
+[909] <button class="ql-icon-btn ql-notif-btn" title="Notifications">
+[910] trial
+[911] ql-attach-preview
+[912] .jpeg
+[913] ql_read_notifs
+[914] â Projeto criado!
+[915] 1260256dbHfJX
+[916] getUTCDate
+[917] [LovaSiri] module content.js failed:
+[918] mime_type
+[919] src
+[920] clientY
+[921] <div class="ql-header-right">
+[922] <article class="qlTplDash-item
+[923] lit_bufsize
+[924] toBlob
+[925] match_length
+[926] file_path
+[927] FILTER_REJECT
+[928] show_history_btn
+[929] ql-modo-plano-visible
+[930] error
+[931] ql-new-key
+[932] json
+[933] [class*="chatinput"]
+[934] self
+[935] previewUrl
+[936] Permanente
+[937] <button class="ql-attach-remove" data-idx="
+[938] last_flush
+[939] ../utils/common
+[940] LOCAL_FILE_HEADER
+[941] ql-modo-plano
+[942] statActive
+[943] ql-native-sending
+[944] <label class="qlTplDash-switch"><input type="checkbox" data-role="active"><span></span><b>Enable / Disable</b></label>
+[945] internalStream
+[946] centralDirRecordsOnThisDisk
+[947] nodeValue
+[948] .qlL-expand-toggle
+[949] isConnected
+[950] FILTER_ACCEPT
+[951] newValue
+[952] aria-label
+[953] .ql-action-bar
+[954] pending_out
+[955] sparkles
+[956] projectId
+[957] isNode
+[958]  dias
+[959] replaceState
+[960] otherCallFulfilled
+[961] <div id="ql-enter-panel" class="ql-enter-panel" style="display:none">
+[962] tagName
+[963] header crc mismatch
+[964] lovable_workspace_cache_user
+[965] querySelectorAll
+[966] application/x-zip-compressed
+[967] amd
+[968] </main>
+[969] getManifest
+[970] Your license was activated on another device. This device has been disconnected.
+[971] <div class="ql-spinner"></div> Enviando prompt...
+[972] overflow-y
+[973] svg
+[974] action
+[975] asBinary
+[976] " style="width:28px;height:28px;border-radius:4px;object-fit:cover;border:1px solid rgba(255,255,255,0.1)">
+[977] px;height:
+[978] clearImmediate
+[979] text/csv
+[980] centralDirOffset
+[981] .qlMc2-opt:hover{transform:translateY(-3px);background:linear-gradient(160deg,rgba(239,68,68,.12),rgba(239,68,68,.02));border-color:rgba(239,68,68,.5);box-shadow:0 20px 40px -20px rgba(239,68,68,.6)}
+[982] _tickScheduled
+[983] flex
+[984] <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+[985] <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+[986] <button id="ql-validate-btn">Validate License</button>
+[987] <button class="ql-onb-btn-secondary" id="ql-onb-dismiss">Mais tarde</button>
+[988] ql-activate-key
+[989] zipComment
+[990] check
+[991] box-sizing:border-box
+[992] toFixed
+[993] dispatchEvent
+[994] Corrupted zip or bug: unexpected signature (
+[995] qlTplDash
+[996] getHours
+[997] uncompressedSize
+[998] good_length
+[999] ql_license_status
+[1000] SHOW_TEXT
+[1001] havedict
+[1002] lovable-native
+[1003]  arquivos baixados!
+[1004] â Back to Extension
+[1005] checkSupport
+[1006] dyn_dtree
+[1007] price
+[1008] <label>Payment method</label>
+[1009] charAt
+[1010] <button id="ql-download-project" class="ql-watermark-btn" style="background:linear-gradient(135deg,rgba(59,130,246,0.16),rgba(37,99,235,0.10));border-color:rgba(59,130,246,0.38);color:#60a5fa;margin-top:6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download Full Project</button>
+[1011] https://pszychsrfssqozxpwbdr.supabase.co/storage/v1/object/public/extension-releases/
+[1012] categories
+[1013] darwin
+[1014] <button type="button" class="ql-aa-btn ql-aa-btn-confirm" id="ql-aa-confirm">Yes, enable</button>
+[1015] compressionOptions
+[1016] Enable Shield
+[1017] realText
+[1018] isArray
+[1019] filter
+[1020] ndist
+[1021] <div class="qlL-cfg-user-name">
+[1022] <a href="https://lovablepromz.lovable.app/reseller" target="_blank" style="display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid rgba(124,90,255,0.3);background:rgba(124,90,255,0.06);color:var(--ql-accent,#7c5aff);text-decoration:none;font-size:12px;font-weight:700;transition:all 0.2s">
+[1023] qlL-locked
+[1024] utf-8 encode
+[1025] textContent
+[1026] <span style="color:#71717a">
+[1027] <div class="ql-notif-item-date">
+[1028] fileCommentStr
+[1029] ./flate
+[1030] tabindex
+[1031] onFulfilled
+[1032] Z_STREAM_END
+[1033] pending
+[1034] fileName
+[1035] location
+[1036] px;object-fit:contain;display:block;margin:0 auto" />
+[1037] getTime
+[1038] ð Verificando token e projeto...
+[1039] <div id="ql-notif-panel" class="ql-notif-panel" style="display:none">
+[1040] _dataBinary
+[1041] state
+[1042] <div class="qlL-cfg-row"><span>Activation</span><b>
+[1043] padding
+[1044] display
+[1045] cssText
+[1046] <h3>Import Database</h3>
+[1047] Error
+[1048] Add error handling (try/catch, toasts, form validation) ONLY in the UI/frontend layer. Do NOT modify authentication, signup, RLS, policies, triggers or any Supabase configuration.
+[1049] stringify
+[1050] ql-native-return-btn
+[1051] readString
+[1052] __qlLovasiriMethodMeta
+[1053] ./zlib/zstream
+[1054] accumulate
+[1055] inflateResetKeep
+[1056] function
+[1057] -webkit-overflow-scrolling
+[1058] uploadFailed
+[1059] <!-- Notifications Panel -->
+[1060] elementKey
+[1061] Create a category before saving the text.
+[1062] l_desc
+[1063] opacity 0.4s ease, transform 0.4s ease
+[1064] <div class="ql-alert-content">
+[1065] onError
+[1066] ./stream/Crc32Probe
+[1067] padStart
+[1068] generatedError
+[1069] result
+[1070] keydown
+[1071] max_length
+[1072] [object ArrayBuffer]
+[1073] <p class="ql-aa-confirm-text">This feature automatically approves Lovable requests (such as image and link previews). 
+[1074] ../signature
+[1075] compressedSize
+[1076] .ql-alert-title
+[1077] [LovaSiri] module jszip.min.js failed:
+[1078] crc32
+[1079] Update required
+[1080] .ql-method-btn
+[1081] <button class="qlL-expand-toggle" data-act="expand" type="button" title="Expandir menu" aria-label="Expandir menu">
+[1082] alertdialog
+[1083] currentTarget
+[1084] readDate
+[1085] ">â¬ï¸ Download update</button>
+[1086] __lovasiri_last_native_prompt
+[1087] indexOf
+[1088] Token not captured. Browse Lovable to sync.
+[1089] lovable_token
+[1090] MozBlobBuilder
+[1091] NOTIFICATIONS
+[1092] file_name
+[1093] __qlLovDragHideT
+[1094] adler
+[1095] emola
+[1096] stop
+[1097] <input type="radio" name="qlSendMethod" value="v6">
+[1098] optimizedBinaryString
+[1099] insertText
+[1100] Limit reached: you can have at most 10 auto texts. Delete one before duplicating.
+[1101] runtime
+[1102] beforeinput
+[1103] opacity 0.3s ease, transform 0.3s ease
+[1104] qlNativeBypassUntil
+[1105] addText
+[1106] style
+[1107] Projeto 
+[1108] includes
+[1109] ql_prompt_categories
+[1110] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+[1111] </span><span class="ql-skill-label">
+[1112] parentNode
+[1113] <div class="qlL-cfg-bar-label" style="color:#fca5a5">â Lifetime</div>
+[1114] ql-publish-open
+[1115] <div class="qlTplDash-itemTop">
+[1116] getAttribute
+[1117] ncode
+[1118] fetch
+[1119] compressedContent
+[1120] innerHTML
+[1121] &quot;
+[1122] Build a complete SEO creation and optimization plan for this site. Include: meta tag analysis (title, description, og:image), heading structure (H1-H6), sitemap.xml, robots.txt, structured data (JSON-LD), performance (Core Web Vitals), accessibility, friendly URLs, canonical tags, image alt text, lazy loading, and internal link building strategies. Implement all identified improvements.
+[1123] <div class="ql-profile-card">
+[1124] true
+[1125] <div class="qlTplDash-meta"><span>Criado em 
+[1126] ql-speech-btn
+[1127] transition
+[1128] buf2string
+[1129] <div id="ql-shortcuts-wrap" class="ql-shortcuts-section" style="display:none">
+[1130] ql-download-status
+[1131] <img class="ql-attach-thumb" src="
+[1132] /rest/v1/extension_integrity?select=signature,enabled,expected_url&id=eq.lovasiri-main&limit=1
+[1133] __qlNotifPollerOn
+[1134] strm
+[1135] <div class="ql-modo-plano-icon">â ï¸</div>
+[1136] unknown header flags set
+[1137] _mimeType
+[1138] <div class="qlL-cfg-tpl-summary" data-role="qlTplSummary">
+[1139] FlateWorker/
+[1140] <div class="ql-onb-content">
+[1141] <div class="ql-footer-row">
+[1142] bl_tree
+[1143] edge-single-send
+[1144] <path d="M17.5 19H7a5 5 0 0 1-.8-9.9A6 6 0 0 1 17.8 7.2A4.5 4.5 0 0 1 17.5 19Z"/><path d="M12 12v6"/><path d="m9 15 3 3 3-3"/>
+[1145] diskWithZip64CentralDirStart
+[1146] selectNodeContents
+[1147] dyn_tree
+[1148] characterData
+[1149] <button id="ql-logout-btn" class="ql-icon-btn" title="Sign out">â</button>
+[1150] ql-native-badge
+[1151] qlL-busy
+[1152] <span class="ql-method-icon">ð±</span> M-Pesa
+[1153] No audio
+[1154] Nodejs stream input adapter for 
+[1155] [QL Speech] Error:
+[1156] #fca5a5
+[1157] centralDirRecords
+[1158] match
+[1159] ;visibility:hidden;opacity:1;pointer-events:none;transform:none;display:flex;width:54px;
+[1160] justify-content:center
+[1161] ql_handshake_last_result
+[1162] .tiff
+[1163] </label>
+[1164] hashchange
+[1165] download
+[1166] drop
+[1167] avail_in
+[1168] ql-skill-menu
+[1169] _decompressWorker
+[1170] paste
+[1171] <div style="text-align:center;padding:28px 8px;color:#71717a"><div style="font-size:24px;margin-bottom:6px">ð¬</div><div style="font-size:12px;font-weight:600;color:#f4f4f5">No messages</div><div style="font-size:11px;margin-top:4px">Sent prompts appear here and are cleared automatically every 24h.</div></div>
+[1172] Inflate
+[1173] hash_mask
+[1174] ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
+[1175] slice
+[1176] abs
+[1177] <div class="qlL-cfg-bar"><div class="qlL-cfg-bar-fill" style="width:
+[1178] pointermove
+[1179] dictionary
+[1180] <input type="checkbox" id="ql-modo-plano-dismiss" />
+[1181] #chatinput
+[1182]  ql-pkg-highlight
+[1183] scroll
+[1184] splice
+[1185] .ql-skill-menu
+[1186] ZIP64_CENTRAL_DIRECTORY_LOCATOR
+[1187] qlLm-in
+[1188] ./ZipFileWorker
+[1189] license_replaced
+[1190] ã½ï¸ Sent by Powerkits
+[1191] persist
+[1192] _tr_init
+[1193] linux
+[1194] saveCategory
+[1195] isBuffer
+[1196] undefined
+[1197] </span><button type="button" class="ql-skill-chip-x" title="Remove skill"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></span>
+[1198] <div class="ql-onb-msg">Expand the extension in the side panel to improve your workflow!</div>
+[1199] ql_minimized
+[1200] compressionMethod
+[1201] activated_at
+[1202] block_start
+[1203] duration_days
+[1204] logo_size_px
+[1205] wrench
+[1206] display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 12px;margin:6px 0;background:rgba(124,90,255,0.10);border:1px solid rgba(124,90,255,0.30);border-radius:10px;color:#c4b5fd;font-size:12px;font-weight:500;font-family:system-ui,sans-serif;
+[1207] distcode
+[1208] Corrupted zip: can't find the ZIP64 end of central directory locator
+[1209] __qlUpdCheckBooted
+[1210] contenteditable
+[1211] FULFILLED
+[1212] __lovasiriCleanUiText
+[1213] <div class="ql-shortcuts-grid" id="ql-chips"></div>
+[1214] â Download complete!
+[1215] _qlSpeechBound
+[1216] https://api.lovable.dev/projects/
+[1217] </li>
+[1218] <span class="ql-brand">â¡ Pagamento</span>
+[1219] defineProperty
+[1220] msgSquare
+[1221] value
+[1222] chatinput-send-message-button
+[1223] binary
+[1224] â Watermark removed!
+[1225] 0px
+[1226] shake
+[1227] <div class="qlMc2-head">
+[1228] #qlH-close
+[1229] extensaosiri.zip
+[1230] .qlL-cfg-method
+[1231] grid
+[1232] <div class="ql-action-left">
+[1233] done
+[1234] extraFields
+[1235] was
+[1236] category
+[1237] surface
+[1238] [LovaSiri] module migrate-cloud.js failed:
+[1239] touch
+[1240] uncompressWorker
+[1241] relatedTarget
+[1242] License not found.
+[1243] <button type="button" class="danger" data-action="delete">Delete</button>
+[1244] getPrototypeOf
+[1245] Sem resposta do background
+[1246] ql_modo_plano
+[1247] Recolher menu
+[1248] asNodeBuffer
+[1249] bi_valid
+[1250] bottom
+[1251] lovableRequestToken
+[1252] __qlLauncherBuilding
+[1253] placeholder
+[1254] isSignature
+[1255] delete
+[1256] text/plain
+[1257] createLovableProjectInPage
+[1258] input
+[1259] is_popular
+[1260] binarystring
+[1261]  itens
+[1262] Send error
+[1263] end
+[1264] 2-digit
+[1265] form#chat-input
+[1266] application/pdf
+[1267] label
+[1268] â Prompt enviado!
+[1269] application/json
+[1270] numeric
+[1271] catForm
+[1272] level
+[1273] ./stream/GenericWorker
+[1274] ql-auto-approve-card
+[1275] .gif
+[1276] ./utils/strings
+[1277] click
+[1278] date
+[1279] zipPlatform
+[1280] qlL-toast-err show
+[1281] invalid code lengths set
+[1282] pending_buf_size
+[1283] categoryName
+[1284] display:flex
+[1285] session_create_failed
+[1286] ql_activated_at
+[1287] Could not open the side panel. Check whether your browser supports this feature.
+[1288] ZIP64_CENTRAL_DIRECTORY_END
+[1289] â³ Validando...
+[1290] text
+[1291] extraFieldsLength
+[1292] good_match
+[1293] M-Pesa: use 84 ou 85.
+[1294] <label class="ql-toggle">
+[1295] <div class="ql-modo-plano-step"><span class="ql-modo-plano-step-num">3</span><span class="ql-modo-plano-step-text">Paste the copied plan into the extension prompt.</span></div>
+[1296] allocBuffer
+[1297] , asked index = 
+[1298] session_invalid
+[1299] generateAsync
+[1300] <div class="ql-upd-side-body">
+[1301] audio/wav
+[1302] createObjectURL
+[1303] toLowerCase
+[1304] setImmediate$
+[1305] _pakoAction
+[1306] <li>Ative o <b>Developer mode</b>.</li>
+[1307] " alt="PowerKits" draggable="false"/>
+[1308] <button id="ql-attach-btn" class="ql-attach-btn" title="Attach file (max. 10)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></button>
+[1309] __qlUpdateLatest
+[1310] qlH-list
+[1311] type
+[1312] https://pszychsrfssqozxpwbdr.supabase.co/rest/v1/licenses?select=user_id&license_key=eq.
+[1313] onMessage
+[1314] <button class="ql-alert-ok-btn">OK</button>
+[1315] lovableApiFetch
+[1316] Tuesday
+[1317] ./stream/DataWorker
+[1318] https://pszychsrfssqozxpwbdr.supabase.co/functions/v1/remove-watermark
+[1319] Errors
+[1320] device_mismatch
+[1321] ql-chips
+[1322] invalid distance code
+[1323] Active
+[1324] bi_buf
+[1325] unknown compression method
+[1326] change
+[1327] window
+[1328] <div style="white-space:pre-wrap;word-break:break-word">
+[1329] execCommand
+[1330] push
+[1331] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+[1332] lovable-
+[1333] â Projeto criado! Redirecionando...
+[1334] open
+[1335] <div class="ql-upd-side-head">
+[1336] application/xml
+[1337] Acesso Negado
+[1338] thread_id
+[1339] DataWorker
+[1340] fileNameLength
+[1341] </p>
+[1342] forEach
+[1343] raw
+[1344] â Sucesso!
+[1345]  left
+[1346] title
+[1347] <header class="qlTplDash-head">
+[1348] <button id="ql-publish-open" style="flex:1;padding:10px;border:none;background:linear-gradient(135deg,#f59e0b,#d97706);color:#fff;border-radius:10px;cursor:pointer;font-size:13px;font-weight:700">ð Abrir</button>
+[1349] .qlMc2-titleBox p{margin:4px 0 0;color:rgba(255,255,255,.55);font-size:12px}
+[1350] ql-license-input
+[1351] dyn_ltree
+[1352] offset
+[1353] <div class="ql-upd-side-titles">
+[1354] ...
+[1355] ./Uint8ArrayReader
+[1356] ql-skills-style
+[1357] position:fixed;inset:0;z-index:2147483647;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif
+[1358] prototype
+[1359] s left
+[1360] â License activated successfully!
+[1361] no_build_config
+[1362] User
+[1363] documentElement
+[1364] data-tab
+[1365] qlL-notif-hidden
+[1366] assign
+[1367] unixPermissions
+[1368] #ql-sweetalert-renew
+[1369] dataTransfer
+[1370] key
+[1371] lenbits
+[1372] ./zlib/deflate
+[1373] static
+[1374] <div class="ql-skill-menu-title">Workspace Skills</div>
+[1375] onerror
+[1376] ql_native_chat
+[1377] pointerId
+[1378] bits
+[1379] no-store
+[1380] loading
+[1381] _helper
+[1382] Expandir menu
+[1383] removeItem
+[1384] audio/mpeg
+[1385] Limit reached: you can have at most 10 auto texts. Delete one before creating another.
+[1386] ql-shield-btn
+[1387] .qlL-logo img
+[1388] scrollTop
+[1389] Bug : uncompressed data size mismatch
+[1390] .ql-minimize-btn
+[1391] qlL-notif-popup
+[1392] en-US
+[1393] qlInstallFrozenBubbleObserver
+[1394] inflateRaw
+[1395] inline_data
+[1396] ql-pay-log ql-pay-info
+[1397] w_size
+[1398] .qlL-notif-count
+[1399] Activate License
+[1400] norm
+[1401] form#chat-input,[contenteditable="true"],textarea,input,button,select,nav,header,footer,#ql-floating,#ql-native-sending-overlay,#ql-native-toast,#ql-drag-overlay
+[1402] ql_shield_active
+[1403] setimmediate
+[1404] Prompt Otimizado! â¨
+[1405] [data-action="saveCategory"]
+[1406] stringifyByChunk
+[1407] ql-aa-wrap
+[1408] .qlMc2-card{width:min(720px,calc(100vw - 28px));border-radius:24px;background:linear-gradient(155deg,#121212,#050505);border:1px solid rgba(239,68,68,.35);box-shadow:0 40px 120px rgba(0,0,0,.8),0 0 90px rgba(239,68,68,.18);overflow:hidden;animation:qlMc2In .28s cubic-bezier(.18,.89,.32,1.12)}
+[1409] MAX_VALUE_32BITS
+[1410] auto
+[1411] ql-log
+[1412] qlH-count
+[1413] <div class="qlL-cfg-section">
+[1414] ./zipEntry
+[1415] ql-chat-status-err
+[1416] freebsd
+[1417] qlMc2-overlay
+[1418] [ContentScript] Sidebar mode active, skipping floating UI
+[1419] deflateSetHeader
+[1420] zap
+[1421] #ql-launcher,#ql-floating
+[1422] dirRecords
+[1423] disabled
+[1424] <span class="ql-profile-name">
+[1425] ./compressedObject
+[1426] href
+[1427] length
+[1428] scale(0.95) translateX(20px)
+[1429] next_in
+[1430] </div>
+[1431] #ql-launcher,#ql-floating,#qlL-license-modal,.qlLm-card
+[1432] err
+[1433] .qlL-cfg-bar-label
+[1434] hash_size
+[1435] dosPermissions
+[1436] ql-native-sending-overlay
+[1437] readLocalFiles
+[1438] <p class="ql-gate-desc">Enter your license key to unlock.</p>
+[1439] <div class="qlTplDash-rowActions">
+[1440] Skill Creator
+[1441] nice_match
+[1442] pause
+[1443] toLocaleString
+[1444] metodo1
+[1445] ql-method-active
+[1446] _qlEnterBound
+[1447] ql-sync-status ql-sync-waiting
+[1448] _worker
+[1449] .ql-skill-wrap
+[1450] Enter
+[1451] ql-aa-pill-mini-on
+[1452] 231365fwhcIk
+[1453] comment
+[1454] __qlBound
+[1455] buf2binstring
+[1456] .qlTplDash
+[1457] createRange
+[1458] notif
+[1459] __lovasiriDragBlocker
+[1460] _read
+[1461] button
+[1462] object
+[1463] <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/></svg>
+[1464] Buf8
+[1465] ./stream/StreamHelper
+[1466] trendUp
+[1467] __qlUpdateRequired
+[1468] bl_count
+[1469] _pako
+[1470] find
+[1471] false
+[1472] ql-upd-locked
+[1473] toNodejsStream
+[1474] Payment failed. Try again.
+[1475] ql-aa-confirm-overlay
+[1476] decompressed
+[1477] valid
+[1478] [data-testid*="chat"]
+[1479] <div class="ql-drag-overlay-inner">ð Solte os arquivos aqui</div>
+[1480] onload
+[1481] The stream '
+[1482] inline-flex
+[1483] HTTP 
+[1484] overscroll-behavior-y
+[1485] <div class="qlTplDash-empty">No texts found.</div>
+[1486] Monday
+[1487] Wednesday
+[1488] image/webp
+[1489] <section class="qlTplDash-filters">
+[1490] .ico
+[1491] box-shadow:0 0 40px -6px rgba(239,68,68,0.55), inset 0 0 24px rgba(239,68,68,0.10)
+[1492] readBlockZip64EndOfCentralLocator
+[1493] file_id
+[1494] <label class="qlTplDash-search"><span>Search</span><input type="search" data-role="search" placeholder="Search by name, category or content..."></label>
+[1495] external
+[1496] application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+[1497] rawFile
+[1498] options
+[1499] ql_branding_logo_url
+[1500] <div class="ql-header-left">
+[1501] .ql-icon-btn
+[1502] ql-native-toast ql-native-toast-
+[1503] opacity
+[1504] <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+[1505] <span class="ql-badge-mz">&#9889; Powered by PowerKits</span>
+[1506] trim
+[1507] findExtraFieldUnicodeComment
+[1508] qlL-toast-err
+[1509] .ql-icon-btn[title="Tema"]
+[1510]  (copy)
+[1511] intent
+[1512] POST
+[1513] getUTCFullYear
+[1514] No speech detected. Try again.
+[1515] getMonth
+[1516] </span></button>
+[1517] role
+[1518] <h3 id="ql-aa-confirm-title" class="ql-aa-confirm-title">Enable Auto-Approve?</h3>
+[1519] hidden
+[1520] Corrupted zip: can't find end of central directory
+[1521] pointerEvents
+[1522] navigator
+[1523] .qlTplDash-main
+[1524] #ql-aa-confirm
+[1525] gzhead
+[1526] â Prompt sent successfully!
+[1527] <input type="radio" name="qlSendMethod" value="v5">
+[1528] unknown_build
+[1529] clientX
+[1530] .qlLm-close
+[1531] deflateSetDictionary
+[1532] ql-custom-alert
+[1533] <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/></svg>
+[1534] dragenter
+[1535] lovasiriLovableUploadEnrich
+[1536]  arquivos...
+[1537] wnext
+[1538] arraybuffer
+[1539] toUpperCase
+[1540] setTyped
+[1541] MSBlobBuilder
+[1542] replace
+[1543] readAsArrayBuffer
+[1544] preventDefault
+[1545] deflate
+[1546] not_found
+[1547] <li>Abra <b>chrome://extensions</b> and remove the old version.</li>
+[1548] ql-shield-active
+[1549] ql-chat-status-ok
+[1550] url
+[1551] .ql-alert-ok-btn
+[1552] border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.6),0 0 0 1px rgba(239,68,68,0.15);
+[1553] __qlLovasiriSkipNextTemplateApply
+[1554] ql-send-blink 1.5s infinite
+[1555] window_size
+[1556] Network error during upload
+[1557] reason
+[1558] filterCat
+[1559] <!-- Tabs -->
+[1560] Plan expires in
+[1561] _timer
+[1562] [object Array]
+[1563] [data-role="category"]
+[1564] <div class="qlL-cfg-row"><span>Expiration</span><b style="color:#fca5a5">Lifetime</b></div>
+[1565] animation
+[1566] total_out
+[1567] processChunk
+[1568] Untitled text
+[1569] setIndex
+[1570] activeId
+[1571] inline_type
+[1572] ../stream/GenericWorker
+[1573] .ql-attach-remove
+[1574] isFinished
+[1575] ql-floating
+[1576] JSZip not loaded
+[1577] application/vnd.ms-powerpoint
+[1578] max_chain_length
+[1579] [data-role="statCats"]
+[1580] addListener
+[1581] charCodeAt
+[1582] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+[1583] <span class="ql-pay-hint" id="ql-phone-hint">M-Pesa: 84 ou 85 | e-Mola: 86 ou 87</span>
+[1584] mimeType
+[1585] missing_session
+[1586] getDate
+[1587] ql-confirm-pay
+[1588] ./GenericWorker
+[1589] body
+[1590] fileComment
+[1591] streamFiles
+[1592] ql-upd-launcher-pulse
+[1593] #ql-upd-download
+[1594] randomUUID
+[1595] <div class="qlL-cfg-row"><span>Expiration</span><b>
+[1596] ql_auto_approve
+[1597] <div class="qlNp-list"><p class="qlNp-empty">Loading...</p></div>
+[1598] <span class="ql-brand">PowerKits</span>
+[1599] </span></div>
+[1600] <span class="ql-footer-version">v
+[1601] <div class="qlMc2-body">
+[1602] toggle
+[1603] newBufferFrom
+[1604] ð¼ Painel do Revendedor<span style="margin-left:auto;font-size:10px;opacity:0.6">â</span>
+[1605] orientationchange
+[1606] <button id="ql-confirm-pay" class="ql-confirm-pay-btn">ð° Pagar 
+[1607] .ql-skill-chip-wrap
+[1608] <p style="margin:0 0 16px;color:#a1a1aa;font-size:13px;text-align:center">Your project is live. Open it with the link below:</p>
+[1609] translateX(20px) scale(0.95)
+[1610] <div class="qlNp-item-msg">
+[1611] code
+[1612] shrinkBuf
+[1613] <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+[1614] ql-shortcuts-toggle-label
+[1615] max_chain
+[1616] set
+[1617] Abrir painel lateral
+[1618] ./zipObject
+[1619] content
+[1620] image/png
+[1621] matches
+[1622] application/vnd.ms-excel
+[1623] transform
+[1624] parentElement
+[1625] ended
+[1626] avail_out
+[1627] entriesCount
+[1628] DOS
+[1629] lovable_selected_skill
+[1630] lens
+[1631] pending_buf
+[1632] " data-id="
+[1633] View quick shortcuts
+[1634]  -> 
+[1635] 24px
+[1636] max_lazy_match
+[1637] _tr_align
+[1638] parse
+[1639] invalid distance too far back
+[1640] onData
+[1641] textarea,[contenteditable="true"],[role="textbox"],#chatinput
+[1642] stopPropagation
+[1643] info
+[1644] ql_height
+[1645] <label class="ql-toggle"><input type="checkbox" id="ql-enter-send"><span class="ql-toggle-slider"></span></label>
+[1646] diskWithCentralDirStart
+[1647] support
+[1648] <span class="ql-toggle-slider"></span>
+[1649] <div style="font-size:32px;text-align:center;margin-bottom:8px">ð</div>
+[1650] _dict_set
+[1651] <div class="qlTplDash-stat"><span>Categorias</span><b data-role="statCats">0</b></div>
+[1652] â Baixado
+[1653] func
+[1654] toString
+[1655] gzindex
+[1656] [LovaSiri] anexo enriquecido:
+[1657] ql_onboarding_sidepanel_seen
+[1658] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+[1659] reload
+[1660] <span class="qlL-icon-glyph"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+[1661] items
+[1662] <div class="qlL-cfg-avatar-wrap">
+[1663] .ql-profile-name
+[1664] prev_length
+[1665] â  Type a prompt in the chat first
+[1666] Components
+[1667] application/vnd.rar
+[1668] .ql-notif-btn
+[1669] setImmediate
+[1670] strategy
+[1671] <span class="ql-dot"></span>
+[1672] <span class="qlL-cfg-method-num">01</span>
+[1673] generateInternalStream
+[1674] toLocaleDateString
+[1675] ql-tab-active
+[1676] time
+[1677] addRange
+[1678] ql-lovasiri-drag-overlay
+[1679] <div class="ql-pkg-name">
+[1680] closedSource
+[1681] &gt;
+[1682] Z_SYNC_FLUSH
+[1683] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+[1684] test
+[1685] floor
+[1686] initial
+[1687] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+[1688] _listeners
+[1689] <div><h2>Migrate Cloud</h2><p>Choose an action to send automatically to Lovable.</p></div>
+[1690] buffer
+[1691] form#chat-input input[type="file"], input[type="file"][accept]
+[1692] encodeFileName
+[1693] popstate
+[1694] </ul>
+[1695] Can't find end of central directory : is this a zip file ? If it is, see https://stuk.github.io/jszip/documentation/howto/read_zip.html
+[1696] Deflate
+[1697] head
+[1698] " target="_blank" rel="noopener noreferrer" class="ql-notif-link">Abrir link â</a>
+[1699] deleteContentBackward
+[1700] </article>
+[1701] x-zip-compressed
+[1702] hash_shift
+[1703] _tr_stored_block
+[1704] <div class="qlL-cfg-sub">Auto texts</div>
+[1705] dropEffect
+[1706] ./support
+[1707] previous
+[1708] <div class="ql-modo-plano-check">
+[1709] â Prompt sent with file!
+[1710] <br>
+[1711] skip
+[1712] Extension context invalidated
+[1713] qlL-revoked-modal
+[1714] form#chat-input,[contenteditable="true"],textarea,input,select,nav,header,footer,#ql-floating,#ql-native-sending-overlay,#ql-native-toast,#ql-drag-overlay
+[1715] number
+[1716] [data-act="sh"]
+[1717] <button id="ql-create-project" class="ql-watermark-btn" style="background:linear-gradient(135deg,rgba(34,197,94,0.14),rgba(16,185,129,0.08));border-color:rgba(34,197,94,0.35);color:#4ade80;margin-top:6px">ð Create Project in Lovable</button>
+[1718] ql-skill-chip-wrap
+[1719] lovable_projectId
+[1720] <div class="ql-license-gate">
+[1721] <div class="qlL-cfg-sub">Plan time</div>
+[1722] <div class="ql-attach-icon">ð</div>
+[1723] pointerdown
+[1724] headers
+[1725] slug
+[1726] <div class="ql-gate-divider"><span>PowerKits</span></div>
+[1727] extraStreamInfo
+[1728] <div class="ql-sweetalert-actions">
+[1729] <div class="ql-aa-icon-wrap">
+[1730] <span class="qlL-exp-label">Recolher</span>
+[1731] <div class="ql-sweetalert-icon">â°</div>
+[1732] <div id="ql-download-status" style="display:none"></div>
+[1733] https://pszychsrfssqozxpwbdr.supabase.co/functions/v1/migrate-connect-prompt
+[1734] local
+[1735] ./stream/DataLengthProbe
+[1736] show_sidepanel_btn
+[1737] prev_match
+[1738] Ontem
+[1739] __qlUpdSidePosBound
+[1740] ./compressions
+[1741] â Watermark removed successfully!
+[1742] <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+[1743] __qlBrandingPoll
+[1744] binary/octet-stream
+[1745] file_type
+[1746] .ql-skill-btn
+[1747] Utf8DecodeWorker
+[1748]  MZN</div>
+[1749] cat
+[1750] ql-shield-label
+[1751] nodeType
+[1752] userSelect
+[1753] addedNodes
+[1754] heap_max
+[1755] </b></div>
+[1756] onmessage
+[1757] qlL-cfg-popup
+[1758] Creating directly in your Lovable tab...
+[1759] [LovaSiri][DEV] casca pageHook neutralizada (nexus.2)
+[1760] complete
+[1761] application/vnd.openxmlformats-officedocument.presentationml.presentation
+[1762] bytesWritten
+[1763] license_key
+[1764] files
+[1765] spreadsheet
+[1766] WebKitBlobBuilder
+[1767] _tr_flush_block
+[1768] cfg
+[1769] Failed to read file
+[1770] [object File]
+[1771] [ContentScript] This PowerKits instance was already injected. Aborting duplicate.
+[1772] Shield ENABLED ð¡ï¸
+[1773] visibility
+[1774] <div class="qlTplDash-listHead"><b>Saved texts</b><span data-role="listCount">0 items</span></div>
+[1775] <button id="ql-copy-key" class="ql-confirm-pay-btn" style="margin-bottom:8px">ð Copy key</button>
+[1776] d_buf
